@@ -1,12 +1,12 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
-  accountRequest,
   ApiError,
-  progressPath,
+  getProgress,
+  updateProgress,
   questionKey,
   useAccount,
   type Account,
-  type Progress,
+  type ProgressUpdate,
 } from "../api/account";
 import type { SheetDetail } from "../api/sheets";
 
@@ -17,8 +17,7 @@ export function useSheetProgress(slug: string, sheet: SheetDetail | undefined) {
   const key = ["progress", user?.id, slug];
   const progress = useQuery({
     queryKey: key,
-    queryFn: ({ signal }) =>
-      accountRequest<Progress>(progressPath(slug), { signal }),
+    queryFn: ({ signal }) => getProgress(slug, user!.id, signal),
     enabled: Boolean(user && sheet?.is_published && !account.isError),
     retry: false,
   });
@@ -48,35 +47,15 @@ export function useSheetProgress(slug: string, sheet: SheetDetail | undefined) {
   );
   const change = useMutation({
     scope: { id: "progress-" + user?.id + "-" + slug },
-    mutationFn: (update: {
-      step: string;
-      topic: string;
-      item?: string;
-      completed?: boolean;
-      notes?: string;
-    }) => {
+    mutationFn: (update: ProgressUpdate) => {
       // Capture ownership before the request; the active account can change
       // while it is in flight.
       const owner = user?.id;
       const cacheKey = ["progress", owner, slug];
-      return accountRequest<Progress>(
-        update.item
-          ? progressPath(
-              slug,
-              "questions",
-              update.step,
-              update.topic,
-              update.item,
-            )
-          : progressPath(slug, "topics", update.step, update.topic),
-        {
-          method: update.item ? "PATCH" : "PUT",
-          body: JSON.stringify(
-            update.item
-              ? { completed: update.completed, notes: update.notes }
-              : { completed: update.completed },
-          ),
-        },
+      return updateProgress(
+        slug,
+        update,
+        owner!,
         account.data?.csrf_token,
       ).then((result) => ({ result, owner, cacheKey }));
     },

@@ -4,13 +4,20 @@ A public, step-by-step learning hub for **DSA, Computer Networks, Operating Syst
 
 ## Stack
 
+For Google login and private progress without a paid application server, use
+[the Supabase Free setup](docs/free-google-login.md). The frontend runs on
+GitHub Pages with managed authentication and PostgreSQL access controlled by
+row-level policies. The FastAPI workflow below remains available for local
+backend development.
+
 The new Learning Workspace adds topic navigation, sheet-wide search, progress
 filters, Continue learning, and private notes beside the selected question.
 Follow [the local review guide](docs/learning-workspace.md) before deploying it.
 
 - Frontend: React, TypeScript, Vite, React Router, TanStack Query, Tailwind CSS
 - Backend: FastAPI, Pydantic, SQLAlchemy, Alembic, psycopg, google-auth
-- Database: PostgreSQL 17
+- Hosted accounts: Supabase Auth + private PostgreSQL learning state
+- Optional API database: PostgreSQL 17
 
 ## Prerequisites
 
@@ -20,7 +27,7 @@ Follow [the local review guide](docs/learning-workspace.md) before deploying it.
 
 Check `python3 --version` before creating the backend virtual environment. On a Mac where `python3` is older than 3.11, install a newer Python first (for example, `brew install python@3.12`) and create the environment with `python3.12 -m venv .venv` instead. A virtual environment keeps the version of Python that created it.
 
-## Run locally
+## Run the optional FastAPI backend locally
 
 From the repository root:
 
@@ -46,6 +53,7 @@ cd frontend
 npm ci
 cp .env.example .env.local
 # Set VITE_GOOGLE_CLIENT_ID in .env.local before testing sign-in.
+# For this FastAPI workflow, also set VITE_ACCOUNT_PROVIDER=api.
 npm run dev
 ```
 
@@ -55,7 +63,7 @@ Open **http://localhost:5173**. Vite forwards `/api` calls to FastAPI at `127.0.
 
 The workflow in `.github/workflows/deploy-pages.yml` validates the published content, runs frontend lint and format checks, audits dependencies for high-severity issues, builds `frontend/`, and deploys `frontend/dist` when `main` is pushed. In the repository's **Settings → Pages**, select **GitHub Actions** as the source. The static build uses relative asset paths, so the same artifact works at `https://atulj98.github.io/thewhitecoder/` and at the custom domain root. Sheet links use hash-based routing because GitHub Pages does not provide an SPA route rewrite.
 
-Only published subjects appear in the public catalog and open through direct sheet links. DSA is currently the only published sheet; CN, OS, DBMS, and OOP metadata remain available for later publication. Reviewed files in `content/published/` are bundled into the Pages build as step-by-step sheets. Drafts in `content/drafts/` are never bundled. GitHub Pages cannot run FastAPI or PostgreSQL; the local development build still reads the API. Google sign-in, question/topic completion, and private notes are implemented. They require a separately hosted API and PostgreSQL database; see [the setup guide](docs/google-progress-setup.md).
+Only published subjects appear in the public catalog and open through direct sheet links. DSA is currently the only published sheet; CN, OS, DBMS, and OOP metadata remain available for later publication. Reviewed files in `content/published/` are bundled into the Pages build as step-by-step sheets. Drafts in `content/drafts/` are never bundled. Google sign-in, question/topic completion, and private notes can use [Supabase Free](docs/free-google-login.md) directly from the frontend. The optional FastAPI account provider still supports the original [API setup](docs/google-progress-setup.md).
 
 To preview the published Pages content locally without PostgreSQL, run `VITE_STATIC_SITE=1 npm run dev` from `frontend/` and open the local URL Vite prints (usually **http://localhost:5173/**). The DSA route is `/#/sheets/dsa`. Use the light/dark toggle in the header to test both themes; the choice is saved on that device.
 
@@ -66,7 +74,7 @@ To preview the published Pages content locally without PostgreSQL, run `VITE_STA
 3. At the DNS provider, add these four `A` records for the root (`@`): `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`. Add a `CNAME` record for `www` pointing to `atulj98.github.io` (without `/thewhitecoder`). Remove conflicting default root or `www` records. Avoid wildcard records.
 4. Check DNS with `dig thewhitecoder.com +noall +answer -t A` and `dig www.thewhitecoder.com +noall +answer -t CNAME`. After GitHub's DNS check and certificate issuance, enable **Enforce HTTPS** in Pages settings. Check `https://thewhitecoder.com/` and `https://thewhitecoder.com/#/sheets/dsa`, plus the `www` redirect.
 
-Domain verification in GitHub Pages settings is recommended to protect ownership. DNS and HTTPS activation can take time to propagate. GitHub Pages hosts only the public static frontend; account login, user progress, the FastAPI service, and PostgreSQL require a separate production deployment before those features can go live.
+Domain verification in GitHub Pages settings is recommended to protect ownership. DNS and HTTPS activation can take time to propagate. GitHub Pages hosts the static frontend; initialize the Free Supabase project, enable Google, and configure the repository's public account variables before deploying account features.
 
 ## Prepare and publish sheet content
 
