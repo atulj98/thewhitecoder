@@ -1,12 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { FilePenLine, LockKeyhole, Save } from "lucide-react";
-import {
-  accountRequest,
-  ApiError,
-  progressPath,
-  type Account,
-} from "../api/account";
+import { ApiError, getQuestionNotes, type Account } from "../api/account";
 import type { WorkspaceQuestion } from "../lib/workspace";
 import type { SheetTracking } from "../lib/useSheetProgress";
 
@@ -42,16 +37,13 @@ export default function NotesPanel({
     queryKey,
     enabled: Boolean(question && allowed),
     queryFn: ({ signal }) =>
-      accountRequest<{ notes: string }>(
-        progressPath(
-          slug,
-          "questions",
-          question!.step.stable_key,
-          question!.topic.stable_key,
-          question!.item.stable_key,
-          "notes",
-        ),
-        { signal },
+      getQuestionNotes(
+        slug,
+        question!.step.stable_key,
+        question!.topic.stable_key,
+        question!.item.stable_key,
+        owner!,
+        signal,
       ),
     retry: false,
     staleTime: 0,

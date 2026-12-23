@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import {
-  accountRequest,
   accountsEnabled,
   ApiError,
   googleClientId,
+  prepareGoogleSignIn,
+  signInWithGoogle,
+  signOutAccount,
   useAccount,
-  type Account,
 } from "../api/account";
 
 interface GoogleIdentity {
@@ -78,26 +79,20 @@ export default function AccountControls() {
     modal?.showModal();
     const target = button.current;
     target?.replaceChildren();
-    Promise.all([
-      loadGoogle(),
-      accountRequest<{ csrf_token: string }>("/auth/csrf", { method: "POST" }),
-    ])
+    Promise.all([loadGoogle(), prepareGoogleSignIn()])
       .then(([google, challenge]) => {
         if (!active || !target) return;
         google.initialize({
           client_id: googleClientId,
-          nonce: challenge.csrf_token,
+          nonce: challenge.nonce,
           auto_select: false,
           callback: async ({ credential }) => {
             if (!active) return;
             setBusy(true);
             setError("");
             try {
-              const result = await accountRequest<Account>(
-                "/auth/google",
-                { method: "POST", body: JSON.stringify({ credential }) },
-                challenge.csrf_token,
-              );
+              const result = await signInWithGoogle(credential, challenge);
+              if (!active) return;
               client.removeQueries({ queryKey: ["progress"] });
               client.removeQueries({ queryKey: ["question-notes"] });
               client.setQueryData(["account"], result);
@@ -139,11 +134,7 @@ export default function AccountControls() {
   const logout = useMutation({
     mutationFn: async () => {
       try {
-        await accountRequest(
-          "/auth/logout",
-          { method: "POST" },
-          account.data?.csrf_token,
-        );
+        await signOutAccount(account.data?.csrf_token);
       } catch (failure) {
         if (!(failure instanceof ApiError && failure.status === 401))
           throw failure;
