@@ -73,8 +73,9 @@ during this stage.
 
 Render builds the existing Dockerfile, connects the API to PostgreSQL over its
 private network, and runs `python -m app.release` before starting the API. The
-release command upgrades migrations and initializes the 241-question DSA sheet
-on a fresh database. Subsequent deployments verify the existing publication
+release command upgrades migrations and initializes all six reviewed sheets
+on a fresh database: 500 DSA questions and 90 prompts in each other subject.
+Subsequent deployments verify each existing publication
 without creating another revision or resetting student data. A different sheet
 manifest stops the release and requires explicit reviewed publication.
 
@@ -82,8 +83,8 @@ The Blueprint sets secure cookies and allows the two HTTPS frontend origins.
 It disables external database connections and waits for CI before subsequent
 automatic API deployments. You do not need Docker installed on your Mac.
 
-The API logs should show either **Initialized dsa publication** or
-**Verified existing dsa publication**, followed by normal Uvicorn startup.
+The API logs should show **Initialized** or **Verified existing** for each
+published subject, followed by normal Uvicorn startup.
 Open the service's assigned `https://...onrender.com/api/v1/health/ready` URL:
 it must return `{"status":"ok"}` before continuing.
 

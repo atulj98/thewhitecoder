@@ -1,0 +1,1114 @@
+{
+  "manifest_version": 1,
+  "slug": "dbms",
+  "steps": [
+    {
+      "stable_key": "relational-modeling",
+      "title": "Relational modeling",
+      "topics": [
+        {
+          "stable_key": "keys-and-integrity-constraints",
+          "title": "Keys and integrity constraints",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use candidate keys, primary keys, foreign keys, uniqueness, and checks to protect data meaning.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Distinguish a candidate key, primary key, and foreign key in a university enrollment schema.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design constraints that prevent a duplicate enrollment and an enrollment for a nonexistent student.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "When should a business identifier remain unique even if the table also has a surrogate primary key?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "relations-and-relational-operations",
+          "title": "Relations and relational operations",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Relate selection, projection, joins, and grouping to SQL's duplicate and NULL semantics.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare relational set semantics with SQL results that may contain duplicate rows.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Express finding students with no enrollments using a join and using NOT EXISTS.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can joining two one-to-many relationships accidentally inflate an aggregate?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "entity-relationships-and-schema-design",
+          "title": "Entity relationships and schema design",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Translate cardinality, optional participation, and many-to-many relationships into tables.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Model customers, orders, and products while preserving the price charged on each historical order.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Convert a many-to-many student-course relationship into tables with explicit keys.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you represent an optional one-to-one profile without allowing multiple profiles per user?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "sql-query-foundations",
+      "title": "SQL query foundations",
+      "topics": [
+        {
+          "stable_key": "joins-and-row-preservation",
+          "title": "Joins and row preservation",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish inner and outer joins and reason about filters before and after a join.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare INNER JOIN and LEFT JOIN when a department has no employees.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Write a query returning every customer and the count of their orders, including customers with none.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can a right-table condition in WHERE turn the effect of a LEFT JOIN into an inner join?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-table-expressions.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "null-aggregation-and-grouping",
+          "title": "NULL, aggregation, and grouping",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Understand three-valued logic, COUNT variants, grouping, and HAVING.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/queries-select-lists.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-select-lists.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare COUNT(*), COUNT(discount), and AVG(discount) when some discount values are NULL.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/functions-aggregate.html",
+              "content_url": "https://www.postgresql.org/docs/17/functions-aggregate.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Write a query listing departments with at least five employees and average salary above a threshold.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/functions-aggregate.html",
+              "content_url": "https://www.postgresql.org/docs/17/functions-aggregate.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why does NOT IN behave unexpectedly if its subquery returns a NULL?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/functions-subquery.html",
+              "content_url": "https://www.postgresql.org/docs/17/functions-subquery.html"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://www.postgresql.org/docs/17/functions-aggregate.html",
+              "content_url": "https://www.postgresql.org/docs/17/functions-aggregate.html"
+            },
+            {
+              "stable_key": "reference-2",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://www.postgresql.org/docs/17/functions-subquery.html",
+              "content_url": "https://www.postgresql.org/docs/17/functions-subquery.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "subqueries-and-common-table-expressions",
+          "title": "Subqueries and common table expressions",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use correlated subqueries and CTEs to make query logic explicit without assuming materialization.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/queries-with.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-with.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a correlated EXISTS query with a join when checking whether an order contains a product.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-with.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-with.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Use a recursive CTE to list all descendants in a parent-child category table.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-with.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-with.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What should you inspect before assuming a CTE always creates an intermediate materialized result?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-with.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-with.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "advanced-sql-practice",
+      "title": "Advanced SQL practice",
+      "topics": [
+        {
+          "stable_key": "window-functions",
+          "title": "Window functions",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate window partitions and ordering from grouping, and state the frame explicitly when needed.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/tutorial-window.html",
+              "content_url": "https://www.postgresql.org/docs/17/tutorial-window.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare ROW_NUMBER, RANK, and DENSE_RANK for salaries containing ties.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/tutorial-window.html",
+              "content_url": "https://www.postgresql.org/docs/17/tutorial-window.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Write a query returning the top three distinct salaries in each department.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/tutorial-window.html",
+              "content_url": "https://www.postgresql.org/docs/17/tutorial-window.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compute a running sales total and explain how tied timestamps and the window frame affect it.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/tutorial-window.html",
+              "content_url": "https://www.postgresql.org/docs/17/tutorial-window.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "set-operations-and-query-equivalence",
+          "title": "Set operations and query equivalence",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use UNION, INTERSECT, and EXCEPT with explicit assumptions about duplicates.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/queries-union.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-union.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare UNION and UNION ALL for combining current and archived orders.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-union.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-union.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Find users active in both January and February using INTERSECT and an equivalent EXISTS query.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-union.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-union.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What duplicate behavior must be preserved when rewriting a set operation as a join?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-union.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-union.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "ordering-and-pagination",
+          "title": "Ordering and pagination",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use a deterministic order and compare offset pagination with a stable keyset cursor.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/queries-limit.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-limit.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why is LIMIT without a suitable ORDER BY unreliable for repeatable pagination?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-limit.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-limit.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Write keyset pagination for records ordered by created_at and a unique id.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-limit.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-limit.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare offset and keyset pagination when rows are inserted while a user browses results.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/queries-limit.html",
+              "content_url": "https://www.postgresql.org/docs/17/queries-limit.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "normalization-and-functional-dependencies",
+      "title": "Normalization and functional dependencies",
+      "topics": [
+        {
+          "stable_key": "dependencies-and-candidate-keys",
+          "title": "Dependencies and candidate keys",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Derive attribute closure and keys from stated dependencies rather than sample rows alone.",
+              "kind": "concept",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Given R(A,B,C) with A -> B and B -> C, derive A+ and identify a candidate key.",
+              "kind": "practice",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "What dependency assumptions would you need before treating email as a key in a user table?",
+              "kind": "practice",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Explain why observing unique values in a small dataset does not establish a functional dependency.",
+              "kind": "practice",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "normal-forms-and-decomposition",
+          "title": "Normal forms and decomposition",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare 1NF, 2NF, 3NF, and BCNF using losslessness and dependency preservation.",
+              "kind": "concept",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Show a partial dependency and a transitive dependency in a table with a composite candidate key.",
+              "kind": "practice",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Decompose R(A,B,C) with A -> B and B -> C into a lossless design.",
+              "kind": "practice",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Can a BCNF decomposition lose dependency preservation, and why does that matter operationally?",
+              "kind": "practice",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "denormalization-decisions",
+          "title": "Denormalization decisions",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Keep a source of truth and make derived-data maintenance and inconsistency windows explicit.",
+              "kind": "concept",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "When could a stored order total be useful, and how would you keep it consistent with order lines?",
+              "kind": "practice",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare a normalized product catalog with a denormalized search projection.",
+              "kind": "practice",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What evidence should justify denormalization before adding duplicated fields to a schema?",
+              "kind": "practice",
+              "source_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf",
+              "content_url": "https://www.db-book.com/slides-dir/PDF-dir/ch7.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "storage-and-buffers",
+      "title": "Storage and buffers",
+      "topics": [
+        {
+          "stable_key": "pages-records-and-heap-files",
+          "title": "Pages, records, and heap files",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Connect logical rows to pages, tuple layout, and physical record placement.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/storage-page-layout.html",
+              "content_url": "https://www.postgresql.org/docs/17/storage-page-layout.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why do database storage engines organize records into pages rather than issue one I/O per field?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/storage-page-layout.html",
+              "content_url": "https://www.postgresql.org/docs/17/storage-page-layout.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain how variable-length records complicate free-space management inside a page.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/storage-page-layout.html",
+              "content_url": "https://www.postgresql.org/docs/17/storage-page-layout.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why does a logical primary key not imply that a PostgreSQL heap is physically sorted by that key?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/storage-page-layout.html",
+              "content_url": "https://www.postgresql.org/docs/17/storage-page-layout.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "storage-layouts-and-workload-shape",
+          "title": "Storage layouts and workload shape",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare row-oriented and column-oriented access using the fields and rows a query touches.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/storage.html",
+              "content_url": "https://www.postgresql.org/docs/17/storage.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare reading one customer record with aggregating one column across a billion records.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/storage.html",
+              "content_url": "https://www.postgresql.org/docs/17/storage.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Estimate pages read when a query touches a small projected column set versus complete wide rows.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/storage.html",
+              "content_url": "https://www.postgresql.org/docs/17/storage.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why should the OLTP or analytical workload influence storage-engine choice instead of a blanket faster claim?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/storage.html",
+              "content_url": "https://www.postgresql.org/docs/17/storage.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "buffer-pools-and-i-o",
+          "title": "Buffer pools and I/O",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish database buffers, operating-system caches, dirty pages, and durable storage.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/runtime-config-resource.html",
+              "content_url": "https://www.postgresql.org/docs/17/runtime-config-resource.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What does a buffer pool cache, and how is a dirty page different from a clean page?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/runtime-config-resource.html",
+              "content_url": "https://www.postgresql.org/docs/17/runtime-config-resource.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain why a warm-cache benchmark can hide the I/O cost of a query.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/runtime-config-resource.html",
+              "content_url": "https://www.postgresql.org/docs/17/runtime-config-resource.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you investigate a memory increase that fails to improve database throughput?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/runtime-config-resource.html",
+              "content_url": "https://www.postgresql.org/docs/17/runtime-config-resource.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "indexes-in-practice",
+      "title": "Indexes in practice",
+      "topics": [
+        {
+          "stable_key": "b-trees-and-ordered-access",
+          "title": "B-trees and ordered access",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Connect index structure to equality, range scans, ordering, and maintenance costs.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-types.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-types.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why can a B-tree index support a salary range query as well as an equality lookup?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-types.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-types.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Choose an index for WHERE customer_id = ? ORDER BY created_at DESC LIMIT 20.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-types.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-types.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can adding an index make writes slower even when a read query becomes faster?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-types.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-types.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "hash-and-specialized-indexes",
+          "title": "Hash and specialized indexes",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Select an index type from its supported operators and the actual query pattern.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-types.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-types.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a hash index with a B-tree for equality and ordered range predicates.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-types.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-types.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "When might a GIN index be appropriate for document or array membership searches?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-types.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-types.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why should an index choice be validated with realistic data selectivity and update frequency?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-types.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-types.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "composite-partial-and-covering-indexes",
+          "title": "Composite, partial, and covering indexes",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Reason about leading columns, predicate coverage, and visibility requirements.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-index-only-scans.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-index-only-scans.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "For an index on (tenant_id, created_at), compare queries filtering both columns with created_at alone.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-multicolumn.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-multicolumn.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design a partial index for the small subset of orders that remain unprocessed.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-partial.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-partial.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can PostgreSQL still consult the heap during an index-only scan?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-index-only-scans.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-index-only-scans.html"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-multicolumn.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-multicolumn.html"
+            },
+            {
+              "stable_key": "reference-2",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://www.postgresql.org/docs/17/indexes-partial.html",
+              "content_url": "https://www.postgresql.org/docs/17/indexes-partial.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "query-execution-and-optimization",
+      "title": "Query execution and optimization",
+      "topics": [
+        {
+          "stable_key": "join-algorithms",
+          "title": "Join algorithms",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare nested-loop, hash, and merge joins using size, ordering, memory, and indexes.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/using-explain.html",
+              "content_url": "https://www.postgresql.org/docs/17/using-explain.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "When can an indexed nested-loop join be preferable to building a hash table?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/using-explain.html",
+              "content_url": "https://www.postgresql.org/docs/17/using-explain.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare hash join and merge join for two large inputs that are already sorted on the join key.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/using-explain.html",
+              "content_url": "https://www.postgresql.org/docs/17/using-explain.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can underestimated join cardinality lead the optimizer to choose an expensive plan?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/using-explain.html",
+              "content_url": "https://www.postgresql.org/docs/17/using-explain.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "statistics-and-plan-choices",
+          "title": "Statistics and plan choices",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish estimated cost from measured time and account for data skew and selectivity.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/planner-optimizer.html",
+              "content_url": "https://www.postgresql.org/docs/17/planner-optimizer.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain why a sequential scan can be the right plan even when an index exists.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/planner-optimizer.html",
+              "content_url": "https://www.postgresql.org/docs/17/planner-optimizer.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How can correlated columns or highly skewed values make cardinality estimates inaccurate?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/planner-optimizer.html",
+              "content_url": "https://www.postgresql.org/docs/17/planner-optimizer.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What would you measure before forcing a particular join order or scan method?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/planner-optimizer.html",
+              "content_url": "https://www.postgresql.org/docs/17/planner-optimizer.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "reading-explain-safely",
+          "title": "Reading EXPLAIN safely",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Read actual rows, loops, timing, and buffer activity; understand that ANALYZE executes a query.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/using-explain.html",
+              "content_url": "https://www.postgresql.org/docs/17/using-explain.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What extra information does EXPLAIN ANALYZE provide beyond EXPLAIN?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/using-explain.html",
+              "content_url": "https://www.postgresql.org/docs/17/using-explain.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "A plan expects 10 rows but reads 1 million. Identify the next statistics and predicate checks.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/using-explain.html",
+              "content_url": "https://www.postgresql.org/docs/17/using-explain.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why must you treat EXPLAIN ANALYZE of a data-changing statement as an executing operation?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/using-explain.html",
+              "content_url": "https://www.postgresql.org/docs/17/using-explain.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "transactions-and-visibility",
+      "title": "Transactions and visibility",
+      "topics": [
+        {
+          "stable_key": "acid-and-transaction-boundaries",
+          "title": "ACID and transaction boundaries",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Define atomicity, consistency, isolation, and durability in terms of a concrete application invariant.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/tutorial-transactions.html",
+              "content_url": "https://www.postgresql.org/docs/17/tutorial-transactions.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain each ACID property using a transfer between two accounts.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/tutorial-transactions.html",
+              "content_url": "https://www.postgresql.org/docs/17/tutorial-transactions.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Choose a transaction boundary for creating an order and reserving its inventory.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/tutorial-transactions.html",
+              "content_url": "https://www.postgresql.org/docs/17/tutorial-transactions.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why does database consistency not automatically validate every business rule?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/tutorial-transactions.html",
+              "content_url": "https://www.postgresql.org/docs/17/tutorial-transactions.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "isolation-levels-and-anomalies",
+          "title": "Isolation levels and anomalies",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Reason about dirty reads, changing reads, phantoms, write skew, and serialization retries.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+              "content_url": "https://www.postgresql.org/docs/17/transaction-iso.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Contrast nonrepeatable reads, phantom reads, and write skew using two concurrent transactions.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+              "content_url": "https://www.postgresql.org/docs/17/transaction-iso.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Build a two-transaction schedule where checking an invariant before writing permits write skew.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+              "content_url": "https://www.postgresql.org/docs/17/transaction-iso.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why must an application using Serializable isolation be prepared to retry an aborted transaction?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+              "content_url": "https://www.postgresql.org/docs/17/transaction-iso.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "mvcc-and-snapshots",
+          "title": "MVCC and snapshots",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Explain snapshot visibility, concurrent row versions, and cleanup without claiming reads never block.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/mvcc-intro.html",
+              "content_url": "https://www.postgresql.org/docs/17/mvcc-intro.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "How can a reader observe an older row version while another transaction updates that row?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/mvcc-intro.html",
+              "content_url": "https://www.postgresql.org/docs/17/mvcc-intro.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare statement snapshots and transaction snapshots for repeated queries.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/mvcc-intro.html",
+              "content_url": "https://www.postgresql.org/docs/17/mvcc-intro.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can a long-running transaction delay removal of obsolete row versions?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/mvcc-intro.html",
+              "content_url": "https://www.postgresql.org/docs/17/mvcc-intro.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "coordination-and-recovery",
+      "title": "Coordination and recovery",
+      "topics": [
+        {
+          "stable_key": "locks-and-deadlocks",
+          "title": "Locks and deadlocks",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use lock scope and ordering to protect compound operations and diagnose contention.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/explicit-locking.html",
+              "content_url": "https://www.postgresql.org/docs/17/explicit-locking.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare row-level and table-level locks for concurrent updates.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/explicit-locking.html",
+              "content_url": "https://www.postgresql.org/docs/17/explicit-locking.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Construct a deadlock using two transactions that lock two rows in opposite order.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/explicit-locking.html",
+              "content_url": "https://www.postgresql.org/docs/17/explicit-locking.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would consistent lock ordering and bounded retries change the failure behavior?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/explicit-locking.html",
+              "content_url": "https://www.postgresql.org/docs/17/explicit-locking.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "write-ahead-logging-and-crash-recovery",
+          "title": "Write-ahead logging and crash recovery",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate log durability, data-page flushing, checkpoints, and application acknowledgment.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/wal-intro.html",
+              "content_url": "https://www.postgresql.org/docs/17/wal-intro.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What ordering rule gives write-ahead logging its name?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/wal-intro.html",
+              "content_url": "https://www.postgresql.org/docs/17/wal-intro.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain how a database can recover a committed update whose data page was not flushed before a crash.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/wal-intro.html",
+              "content_url": "https://www.postgresql.org/docs/17/wal-intro.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why is a checkpoint different from a complete backup or a promise that recovery needs no log?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/wal-intro.html",
+              "content_url": "https://www.postgresql.org/docs/17/wal-intro.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "backups-and-restoration",
+          "title": "Backups and restoration",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Choose backups from recovery objectives and verify restoration rather than backup creation alone.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/backup.html",
+              "content_url": "https://www.postgresql.org/docs/17/backup.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare logical dumps, physical backups, and continuous archiving.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/backup.html",
+              "content_url": "https://www.postgresql.org/docs/17/backup.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Define RPO and RTO for a shop that can lose at most five minutes of orders.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/backup.html",
+              "content_url": "https://www.postgresql.org/docs/17/backup.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What must a restoration drill check beyond whether the backup file exists?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/backup.html",
+              "content_url": "https://www.postgresql.org/docs/17/backup.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "distributed-data-and-design-reviews",
+      "title": "Distributed data and design reviews",
+      "topics": [
+        {
+          "stable_key": "partitioning-and-sharding",
+          "title": "Partitioning and sharding",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish partitioning within one database from distribution across independently managed nodes.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare time-based partitioning with tenant-based sharding for a large event table.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Choose a shard key for a multi-tenant service and explain how a hot tenant changes the design.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would a cross-shard transaction complicate a seemingly simple money transfer?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding"
+            }
+          ]
+        },
+        {
+          "stable_key": "replication-and-consistency",
+          "title": "Replication and consistency",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Make lag, failover, read routing, and acknowledgment guarantees explicit.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/high-availability.html",
+              "content_url": "https://www.postgresql.org/docs/17/high-availability.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare asynchronous and synchronous replication in terms of latency and acknowledged data loss.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/high-availability.html",
+              "content_url": "https://www.postgresql.org/docs/17/high-availability.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain why a user may not immediately see their write when a read goes to a replica.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/high-availability.html",
+              "content_url": "https://www.postgresql.org/docs/17/high-availability.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What evidence would you need before promoting a standby after an ambiguous primary failure?",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/high-availability.html",
+              "content_url": "https://www.postgresql.org/docs/17/high-availability.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "schema-and-workload-capstones",
+          "title": "Schema and workload capstones",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Review schema, access paths, concurrency, and recovery together for a realistic workload.",
+              "kind": "concept",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design a booking schema that prevents two successful reservations for the same seat.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Review an order-history query and propose keys and indexes based on its filters and ordering.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Plan a backward-compatible schema change while old and new application versions run together.",
+              "kind": "practice",
+              "source_url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+              "content_url": "https://www.postgresql.org/docs/17/ddl-constraints.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

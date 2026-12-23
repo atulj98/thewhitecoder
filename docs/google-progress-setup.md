@@ -7,7 +7,7 @@ topic completion, and private notes. The public sheet remains available to guest
 ## What students see
 
 - Sign in with Google creates an account on the first successful sign-in.
-- A completed question increments the count, for example **1/241**. Unchecking it decrements it.
+- A completed question increments the count, for example **1/500** for DSA. Unchecking it decrements it.
 - Topic completion checks all practice questions in that topic in one transaction.
   The subtopic checkbox stays unchecked until every question is completed;
   partial completion is shown by the count.
@@ -186,7 +186,7 @@ environment files.
 ## Step 6: Verify locally
 
 1. Open `http://localhost:5173/#/sheets/dsa` and sign in with your Google account.
-2. Check a question: the count becomes 1/241. Refresh and verify it remains checked.
+2. Check a DSA question: the count becomes 1/500. Refresh and verify it remains checked.
 3. Save notes, close the editor, refresh, and reopen the same question's notes.
 4. Complete a topic, uncheck one question, and inspect its mixed state and count.
 5. Clear that topic and verify the saved notes remain.

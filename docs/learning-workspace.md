@@ -1,9 +1,13 @@
 # Learning Workspace: local review first
 
-This frontend update is based on main commit `f38ad90`. It uses the existing
-Google sign-in, progress, and private-notes APIs. The PostgreSQL schema, backend,
-published DSA manifest, question keys, and Render configuration are unchanged.
-The sheet still contains 24 steps, 102 subtopics, and 241 practice questions.
+The workspace is shared by all six published subjects. DSA contains 24 steps,
+102 subtopics, and 500 practice entries; OOPS, DBMS, OS, CN, and System Design
+each contain 90 prompts. Google sign-in and private learning data use the
+[Supabase Free setup](free-google-login.md) on the live site.
+
+The patch-application instructions below describe the original workspace update
+based on main commit `f38ad90`. Current checkouts should pull `main` and follow
+the current setup guide; the old patch is historical migration material.
 
 ## What changed
 

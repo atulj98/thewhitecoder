@@ -9,7 +9,7 @@ def test_dsa_practice_path_is_complete_and_directly_linked():
     assert len(manifest.steps) == 24
     topics = [topic for step in manifest.steps for topic in step.topics]
     assert len(topics) == 102
-    assert sum(item.kind == "practice" for topic in topics for item in topic.items) == 241
+    assert sum(item.kind == "practice" for topic in topics for item in topic.items) == 500
     assert [step.stable_key for step in manifest.steps][14:17] == [
         "binary-search-tree",
         "combinatorics",
@@ -26,16 +26,17 @@ def test_dsa_practice_path_is_complete_and_directly_linked():
                 "leetcode.com",
                 "www.geeksforgeeks.org",
                 "codeforces.com",
+                "cses.fi",
             }, question.title
 
     dp = manifest.steps[18]
     assert dp.stable_key == "dynamic-programming"
     assert len(dp.topics) == 7
     assert all(
-        sum(item.kind == "practice" for item in topic.items) == 3 for topic in dp.topics[:-1]
+        sum(item.kind == "practice" for item in topic.items) >= 5 for topic in dp.topics[:-1]
     )
     assert dp.topics[-1].stable_key == "digit-dp"
-    assert sum(item.kind == "practice" for item in dp.topics[-1].items) == 4
+    assert sum(item.kind == "practice" for item in dp.topics[-1].items) >= 5
 
 
 def test_questions_have_unique_links_except_the_intentional_two_tree_approaches():

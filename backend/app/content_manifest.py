@@ -56,7 +56,7 @@ class StepManifest(ManifestModel):
 
 class SheetManifest(ManifestModel):
     manifest_version: Literal[1]
-    slug: Literal["dsa", "cn", "os", "dbms", "oops"]
+    slug: Literal["dsa", "cn", "os", "dbms", "oops", "system-design"]
     steps: list[StepManifest] = Field(min_length=1)
 
     @model_validator(mode="after")

@@ -31,6 +31,10 @@ export default function WorkspaceQuestions({
     <div className="workspace-question-list" aria-label="Practice questions">
       {visible.map((question) => {
         const entry = ready ? tracking.entries.get(question.key) : undefined;
+        const referenceOnly = Boolean(
+          question.item.content_url &&
+          question.item.content_url === question.item.source_url,
+        );
         return (
           <article
             key={question.key}
@@ -67,40 +71,49 @@ export default function WorkspaceQuestions({
               </button>
             </div>
             <div className="workspace-question-actions">
-              <span className="workspace-content-link">
-                Content{" "}
-                {getProgrammingLesson(
-                  slug,
-                  question.step.stable_key,
-                  question.topic.stable_key,
-                ) ? (
-                  <button
-                    className="workspace-content-read"
-                    aria-label={`Read lesson for ${question.topic.title}`}
-                    onClick={() => onLearn(question)}
-                  >
-                    Learn
-                  </button>
-                ) : question.item.content_url ? (
-                  <a
-                    href={question.item.content_url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Read <ArrowUpRight size={12} />
-                  </a>
-                ) : (
-                  <span aria-label="Content coming soon">—</span>
-                )}
-              </span>
+              {!referenceOnly && (
+                <span className="workspace-content-link">
+                  Content{" "}
+                  {getProgrammingLesson(
+                    slug,
+                    question.step.stable_key,
+                    question.topic.stable_key,
+                  ) ? (
+                    <button
+                      className="workspace-content-read"
+                      aria-label={`Read lesson for ${question.topic.title}`}
+                      onClick={() => onLearn(question)}
+                    >
+                      Learn
+                    </button>
+                  ) : question.item.content_url ? (
+                    <a
+                      href={question.item.content_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Read <ArrowUpRight size={12} />
+                    </a>
+                  ) : (
+                    <span aria-label="Content coming soon">—</span>
+                  )}
+                </span>
+              )}
               {question.item.source_url && (
                 <a
                   className="workspace-solve-link"
                   href={question.item.source_url}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={
+                    referenceOnly
+                      ? `Read reference for ${question.item.title}`
+                      : undefined
+                  }
                 >
-                  {platformName(question.item.source_url)}
+                  {referenceOnly
+                    ? "Read reference"
+                    : platformName(question.item.source_url)}
                   <ArrowUpRight size={13} />
                 </a>
               )}

@@ -72,9 +72,9 @@ afterAll(async () => {
 });
 
 describe("Supabase private learning state", () => {
-  it("matches all 241 published practice questions and returns a fresh empty account", async () => {
+  it("matches all 500 published DSA questions and returns a fresh empty account", async () => {
     expect(await snapshot()).toMatchObject({
-      total: 241,
+      total: 500,
       completed: 0,
       entries: [],
     });
@@ -108,7 +108,7 @@ describe("Supabase private learning state", () => {
       "select public.twc_complete_topic($1,$2,$3,true) as value",
       args.slice(0, 3),
     );
-    expect(result.rows[0].value.completed).toBe(3);
+    expect(result.rows[0].value.completed).toBe(5);
     await db.query(
       "select public.twc_complete_topic($1,$2,$3,false)",
       args.slice(0, 3),
@@ -222,7 +222,7 @@ describe("Supabase private learning state", () => {
     );
     await login(alice);
     expect(await snapshot()).toMatchObject({
-      total: 240,
+      total: 499,
       completed: 0,
       entries: [],
     });
@@ -243,6 +243,66 @@ describe("Supabase private learning state", () => {
     await db.exec("reset role");
     await db.exec(seed);
     await login(alice);
-    expect(await snapshot()).toMatchObject({ total: 241, completed: 1 });
+    expect(await snapshot()).toMatchObject({ total: 500, completed: 1 });
+  });
+  it("keeps completions and private notes independent across all six sheets", async () => {
+    const { rows } = await db.query<{
+      sheet_slug: string;
+      step_key: string;
+      topic_key: string;
+      item_key: string;
+    }>(`select distinct on (sheet_slug) sheet_slug, step_key, topic_key, item_key
+        from public.twc_catalog_questions where is_active
+        order by sheet_slug, step_key, topic_key, item_key`);
+    expect(rows.map((row) => row.sheet_slug)).toEqual([
+      "cn",
+      "dbms",
+      "dsa",
+      "oops",
+      "os",
+      "system-design",
+    ]);
+    for (const row of rows) {
+      const parameters = [
+        row.sheet_slug,
+        row.step_key,
+        row.topic_key,
+        row.item_key,
+      ];
+      await db.query("select public.twc_save_question($1,$2,$3,$4,true,$5)", [
+        ...parameters,
+        `Private note for ${row.sheet_slug}`,
+      ]);
+    }
+    for (const row of rows) {
+      const parameters = [
+        row.sheet_slug,
+        row.step_key,
+        row.topic_key,
+        row.item_key,
+      ];
+      const progress = await db.query<{
+        value: { total: number; completed: number; entries: unknown[] };
+      }>("select public.twc_progress_snapshot($1) as value", [row.sheet_slug]);
+      expect(progress.rows[0].value).toMatchObject({
+        total: row.sheet_slug === "dsa" ? 500 : 90,
+        completed: 1,
+      });
+      expect(progress.rows[0].value.entries).toHaveLength(1);
+      const notes = await db.query<{ value: { notes: string } }>(
+        "select public.twc_question_notes($1,$2,$3,$4) as value",
+        parameters,
+      );
+      expect(notes.rows[0].value.notes).toBe(
+        `Private note for ${row.sheet_slug}`,
+      );
+    }
+    await login(bob);
+    for (const row of rows) {
+      const { rows: progress } = await db.query<{
+        value: { completed: number; entries: unknown[] };
+      }>("select public.twc_progress_snapshot($1) as value", [row.sheet_slug]);
+      expect(progress[0].value).toMatchObject({ completed: 0, entries: [] });
+    }
   });
 });

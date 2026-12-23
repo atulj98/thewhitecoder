@@ -1,6 +1,11 @@
 # The White Coder - Study Sheets
 
-A public, step-by-step learning hub for **DSA, Computer Networks, Operating Systems, DBMS, and OOP** under The White Coder brand. The DSA sheet has 24 ordered steps, 102 subtopics, and 241 curated practice questions with direct LeetCode, GeeksforGeeks, or Codeforces links. Each topic has a study focus and two or more questions in a suggested order. Combinatorics follows Binary Search Tree; Dynamic Programming has seven topics, ending with Digit DP. Each question's separate content link is currently shown as `-` until learning resources are added. The other four subjects remain in preparation.
+A public, step-by-step learning hub for **DSA, Computer Networks, Operating Systems, DBMS, OOPS, and System Design** under The White Coder brand. The six published sheets contain **950 questions**: 500 coding questions in the 24-step DSA roadmap and 90 original explanation, application, and design prompts in each of the other five subjects. Every new CS topic includes a study focus and primary reading references. The existing Step 1 articles and visual labs remain available.
+
+See [the curriculum research and coverage report](docs/curriculum-expansion-research.md)
+for the subject outlines, source selection, access checks, and saved-progress
+compatibility details. Coding tasks link to their platforms; the other subjects
+use original prompts with supporting documentation.
 
 ## Stack
 
@@ -44,7 +49,7 @@ alembic upgrade head
 uvicorn app.main:app --reload --port 8000
 ```
 
-For Google login, complete [the Google and progress setup](docs/google-progress-setup.md) and import/publish the DSA manifest before running the frontend.
+For Google login, complete [the Google and progress setup](docs/google-progress-setup.md) and import/publish the reviewed manifests before running the frontend in API mode. A fresh backend release initializes all six published subjects; an existing publication still requires the explicit reviewed import/publish workflow when its content changes.
 
 Open another terminal:
 
@@ -63,7 +68,7 @@ Open **http://localhost:5173**. Vite forwards `/api` calls to FastAPI at `127.0.
 
 The workflow in `.github/workflows/deploy-pages.yml` validates the published content, runs frontend lint and format checks, audits dependencies for high-severity issues, builds `frontend/`, and deploys `frontend/dist` when `main` is pushed. In the repository's **Settings → Pages**, select **GitHub Actions** as the source. The static build uses relative asset paths, so the same artifact works at `https://atulj98.github.io/thewhitecoder/` and at the custom domain root. Sheet links use hash-based routing because GitHub Pages does not provide an SPA route rewrite.
 
-Only published subjects appear in the public catalog and open through direct sheet links. DSA is currently the only published sheet; CN, OS, DBMS, and OOP metadata remain available for later publication. Reviewed files in `content/published/` are bundled into the Pages build as step-by-step sheets. Drafts in `content/drafts/` are never bundled. Google sign-in, question/topic completion, and private notes can use [Supabase Free](docs/free-google-login.md) directly from the frontend. The optional FastAPI account provider still supports the original [API setup](docs/google-progress-setup.md).
+Only published subjects appear in the public catalog and open through direct sheet links. All six subjects are published. Reviewed files in `content/published/` are built as separate sheet chunks and loaded when a student opens that subject. Drafts in `content/drafts/` are never bundled. Google sign-in, question/topic completion, and private notes can use [Supabase Free](docs/free-google-login.md) directly from the frontend. The optional FastAPI account provider still supports the original [API setup](docs/google-progress-setup.md).
 
 To preview the published Pages content locally without PostgreSQL, run `VITE_STATIC_SITE=1 npm run dev` from `frontend/` and open the local URL Vite prints (usually **http://localhost:5173/**). The DSA route is `/#/sheets/dsa`. Use the light/dark toggle in the header to test both themes; the choice is saved on that device.
 
@@ -78,7 +83,9 @@ Domain verification in GitHub Pages settings is recommended to protect ownership
 
 ## Prepare and publish sheet content
 
-The DSA roadmap in `content/published/dsa.json` follows the supplied topic outline, with Dynamic Programming added after Graph as an essential bridge to advanced problem solving. The selection and ordering of problems were independently curated after reviewing a public DSA roadmap for progression; neither its layout nor its problem list was copied. Start with the study focus for each topic, then solve its questions in order. Practice questions have not yet been matched to a source PDF. For later sheets, transcribe one PDF at a time into `content/drafts/<slug>.json` (`dsa`, `cn`, `os`, `dbms`, or `oops`). Draft JSON files are ignored by Git; reviewed published copies are committed. Preserve each PDF's actual ordering, titles, and links. A minimal **shape example**, with placeholder titles to replace, is:
+The DSA roadmap in `content/published/dsa.json` retains its supplied topic outline and existing stable question identities. Added coding questions were curated against official LeetCode and CSES catalogs. The five CS curricula are independently written prompts informed by first-party documentation and open university textbooks; their supporting references are recorded in the research report. Start with the study focus for each topic, then work through its questions in order.
+
+Prepare future changes in `content/drafts/<slug>.json` (`dsa`, `cn`, `os`, `dbms`, `oops`, or `system-design`). Draft JSON files are ignored by Git; reviewed published copies are committed. If importing a supplied source document, preserve its actual ordering, titles, and links rather than inventing attributions. A minimal **shape example**, with placeholder titles to replace, is:
 
 ```json
 {

@@ -35,8 +35,9 @@ and note reads. Functions derive the owner from `auth.uid()`; the browser
 never supplies a user ID to a database operation. All functions run with the
 caller's permissions. Anonymous users have no table or function access.
 
-The seed transaction includes the 241 reviewed practice question keys from
-`content/published/`. To publish catalog changes later, run
+The seed transaction includes the 950 reviewed practice question keys across
+all six sheets in `content/published/`: 500 DSA questions and 90 each for OOPS,
+DBMS, OS, CN, and System Design. To publish catalog changes later, run
 `node scripts/supabase-catalog.mjs`, review the updated SQL, apply that seed
 transaction, and deploy the matching frontend. Removed questions are retired
 without deleting private historical records. Catalog mismatches disable
