@@ -72,8 +72,17 @@ export function platformName(url: string) {
     if (host === "leetcode.com") return "LeetCode";
     if (host === "geeksforgeeks.org") return "GFG";
     if (host === "codeforces.com") return "Codeforces";
-    return "Practice";
+    if (host === "cses.fi") return "CSES";
+    if (host === "learn.microsoft.com") return "Microsoft Learn";
+    if (host === "dev.java") return "Java Docs";
+    if (host === "isocpp.github.io") return "C++ Guidelines";
+    if (host === "postgresql.org") return "PostgreSQL";
+    if (host === "pages.cs.wisc.edu") return "OSTEP";
+    if (host === "rfc-editor.org") return "IETF";
+    if (host === "sre.google") return "Google SRE";
+    if (host === "aws.amazon.com") return "AWS";
+    return "Reference";
   } catch {
-    return "Practice";
+    return "Reference";
   }
 }

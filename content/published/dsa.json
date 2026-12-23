@@ -36,6 +36,20 @@
               "kind": "practice",
               "source_url": "https://codeforces.com/problemset/problem/158/A",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1068",
+              "title": "Weird Algorithm",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1068",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-subtract-the-product-and-sum-of-digits-of-an-integer",
+              "title": "Subtract the Product and Sum of Digits of an Integer",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+              "content_url": null
             }
           ]
         },
@@ -61,6 +75,27 @@
               "title": "Number of Steps to Reduce a Number to Zero",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-fizz-buzz",
+              "title": "Fizz Buzz",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/fizz-buzz/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-add-digits",
+              "title": "Add Digits",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/add-digits/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-of-matches-in-tournament",
+              "title": "Count of Matches in Tournament",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-of-matches-in-tournament/",
               "content_url": null
             }
           ]
@@ -88,6 +123,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/build-array-from-permutation/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-concatenation-of-array",
+              "title": "Concatenation of Array",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/concatenation-of-array/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-richest-customer-wealth",
+              "title": "Richest Customer Wealth",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/richest-customer-wealth/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-final-value-of-variable-after-performing-operations",
+              "title": "Final Value of Variable After Performing Operations",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/final-value-of-variable-after-performing-operations/",
+              "content_url": null
             }
           ]
         },
@@ -113,6 +169,27 @@
               "title": "Wrong Subtraction",
               "kind": "practice",
               "source_url": "https://codeforces.com/problemset/problem/977/A",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-kids-with-the-greatest-number-of-candies",
+              "title": "Kids With the Greatest Number of Candies",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-number-of-words-found-in-sentences",
+              "title": "Maximum Number of Words Found in Sentences",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-difference-between-element-sum-and-digit-sum-of-an-array",
+              "title": "Difference Between Element Sum and Digit Sum of an Array",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/",
               "content_url": null
             }
           ]
@@ -269,6 +346,13 @@
               "title": "Rotate Array",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/rotate-array/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-replace-elements-with-greatest-element-on-right-side",
+              "title": "Replace Elements with Greatest Element on Right Side",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/",
               "content_url": null
             }
           ]
@@ -443,6 +527,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-reverse-vowels-of-a-string",
+              "title": "Reverse Vowels of a String",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/reverse-vowels-of-a-string/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-reverse-only-letters",
+              "title": "Reverse Only Letters",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/reverse-only-letters/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-string-compression",
+              "title": "String Compression",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/string-compression/",
+              "content_url": null
             }
           ]
         },
@@ -475,6 +580,20 @@
               "title": "Valid Palindrome II",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/valid-palindrome-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-find-all-anagrams-in-a-string",
+              "title": "Find All Anagrams in a String",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-break-a-palindrome",
+              "title": "Break a Palindrome",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/break-a-palindrome/",
               "content_url": null
             }
           ]
@@ -509,6 +628,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/string-to-integer-atoi/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-compare-version-numbers",
+              "title": "Compare Version Numbers",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/compare-version-numbers/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-decode-string",
+              "title": "Decode String",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/decode-string/",
+              "content_url": null
             }
           ]
         },
@@ -534,6 +667,27 @@
               "title": "Longest Common Prefix",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/longest-common-prefix/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-add-strings",
+              "title": "Add Strings",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/add-strings/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-multiply-strings",
+              "title": "Multiply Strings",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/multiply-strings/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-remove-all-adjacent-duplicates-in-string",
+              "title": "Remove All Adjacent Duplicates In String",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
               "content_url": null
             }
           ]
@@ -567,6 +721,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-intersection-of-two-arrays",
+              "title": "Intersection of Two Arrays",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/intersection-of-two-arrays/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-longest-consecutive-sequence",
+              "title": "Longest Consecutive Sequence",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-ransom-note",
+              "title": "Ransom Note",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/ransom-note/",
+              "content_url": null
             }
           ]
         },
@@ -592,6 +767,27 @@
               "title": "4Sum II",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/4sum-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-number-of-good-pairs",
+              "title": "Number of Good Pairs",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/number-of-good-pairs/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-max-number-of-k-sum-pairs",
+              "title": "Max Number of K-Sum Pairs",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/max-number-of-k-sum-pairs/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-number-of-bad-pairs",
+              "title": "Count Number of Bad Pairs",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-number-of-bad-pairs/",
               "content_url": null
             }
           ]
@@ -626,6 +822,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-continuous-subarray-sum",
+              "title": "Continuous Subarray Sum",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/continuous-subarray-sum/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-make-sum-divisible-by-p",
+              "title": "Make Sum Divisible by P",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/make-sum-divisible-by-p/",
+              "content_url": null
             }
           ]
         },
@@ -651,6 +861,27 @@
               "title": "Top K Frequent Elements",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/top-k-frequent-elements/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-isomorphic-strings",
+              "title": "Isomorphic Strings",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/isomorphic-strings/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-word-pattern",
+              "title": "Word Pattern",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/word-pattern/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-find-duplicate-file-in-system",
+              "title": "Find Duplicate File in System",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/find-duplicate-file-in-system/",
               "content_url": null
             }
           ]
@@ -684,6 +915,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/sort-an-array/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-relative-sort-array",
+              "title": "Relative Sort Array",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/relative-sort-array/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-sort-array-by-parity",
+              "title": "Sort Array By Parity",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/sort-array-by-parity/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-sort-array-by-increasing-frequency",
+              "title": "Sort Array by Increasing Frequency",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+              "content_url": null
             }
           ]
         },
@@ -709,6 +961,27 @@
               "title": "Insertion Sort",
               "kind": "practice",
               "source_url": "https://www.geeksforgeeks.org/problems/insertion-sort/1",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-insertion-sort-list",
+              "title": "Insertion Sort List",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/insertion-sort-list/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-height-checker",
+              "title": "Height Checker",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/height-checker/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-sort-the-students-by-their-kth-score",
+              "title": "Sort the Students by Their Kth Score",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/sort-the-students-by-their-kth-score/",
               "content_url": null
             }
           ]
@@ -736,6 +1009,27 @@
               "kind": "practice",
               "source_url": "https://www.geeksforgeeks.org/problems/quick-sort/1",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-sort-list",
+              "title": "Sort List",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/sort-list/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-global-and-local-inversions",
+              "title": "Global and Local Inversions",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/global-and-local-inversions/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1162",
+              "title": "Sorting Methods",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1162",
+              "content_url": null
             }
           ]
         },
@@ -761,6 +1055,27 @@
               "title": "Sort Colors",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/sort-colors/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-largest-number",
+              "title": "Largest Number",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/largest-number/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-h-index",
+              "title": "H-Index",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/h-index/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-gap",
+              "title": "Maximum Gap",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-gap/",
               "content_url": null
             }
           ]
@@ -794,6 +1109,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/guess-number-higher-or-lower/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-sqrtx",
+              "title": "Sqrt(x)",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/sqrtx/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-arranging-coins",
+              "title": "Arranging Coins",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/arranging-coins/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-valid-perfect-square",
+              "title": "Valid Perfect Square",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/valid-perfect-square/",
+              "content_url": null
             }
           ]
         },
@@ -819,6 +1155,27 @@
               "title": "Find First and Last Position of Element in Sorted Array",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-find-smallest-letter-greater-than-target",
+              "title": "Find Smallest Letter Greater Than Target",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/find-smallest-letter-greater-than-target/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-find-right-interval",
+              "title": "Find Right Interval",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/find-right-interval/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-negative-numbers-in-a-sorted-matrix",
+              "title": "Count Negative Numbers in a Sorted Matrix",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/",
               "content_url": null
             }
           ]
@@ -853,6 +1210,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/split-array-largest-sum/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-magnetic-force-between-two-balls",
+              "title": "Magnetic Force Between Two Balls",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/magnetic-force-between-two-balls/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-number-of-days-to-make-m-bouquets",
+              "title": "Minimum Number of Days to Make m Bouquets",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+              "content_url": null
             }
           ]
         },
@@ -878,6 +1249,27 @@
               "title": "Search in Rotated Sorted Array",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-search-in-rotated-sorted-array-ii",
+              "title": "Search in Rotated Sorted Array II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-find-peak-element",
+              "title": "Find Peak Element",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/find-peak-element/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-search-a-2d-matrix",
+              "title": "Search a 2D Matrix",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/search-a-2d-matrix/",
               "content_url": null
             }
           ]
@@ -918,6 +1310,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/container-with-most-water/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-3sum",
+              "title": "3Sum",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/3sum/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-trapping-rain-water",
+              "title": "Trapping Rain Water",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/trapping-rain-water/",
+              "content_url": null
             }
           ]
         },
@@ -951,6 +1357,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-is-subsequence",
+              "title": "Is Subsequence",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/is-subsequence/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-backspace-string-compare",
+              "title": "Backspace String Compare",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/backspace-string-compare/",
+              "content_url": null
             }
           ]
         },
@@ -976,6 +1396,27 @@
               "title": "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-number-of-vowels-in-a-substring-of-given-length",
+              "title": "Maximum Number of Vowels in a Substring of Given Length",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-permutation-in-string",
+              "title": "Permutation in String",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/permutation-in-string/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-sum-of-distinct-subarrays-with-length-k",
+              "title": "Maximum Sum of Distinct Subarrays With Length K",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/",
               "content_url": null
             }
           ]
@@ -1010,6 +1451,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-fruit-into-baskets",
+              "title": "Fruit Into Baskets",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/fruit-into-baskets/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-window-substring",
+              "title": "Minimum Window Substring",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-window-substring/",
+              "content_url": null
             }
           ]
         },
@@ -1042,6 +1497,20 @@
               "title": "Binary Subarrays With Sum",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-subarrays-where-max-element-appears-at-least-k-times",
+              "title": "Count Subarrays Where Max Element Appears at Least K Times",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-subarrays-where-max-element-appears-at-least-k-times/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-subarrays-with-score-less-than-k",
+              "title": "Count Subarrays With Score Less Than K",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-subarrays-with-score-less-than-k/",
               "content_url": null
             }
           ]
@@ -1082,6 +1551,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/powx-n/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-2165",
+              "title": "Tower of Hanoi",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/2165",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-k-th-symbol-in-grammar",
+              "title": "K-th Symbol in Grammar",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/k-th-symbol-in-grammar/",
+              "content_url": null
             }
           ]
         },
@@ -1108,6 +1591,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/combinations/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-subsets-ii",
+              "title": "Subsets II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/subsets-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-combination-sum",
+              "title": "Combination Sum",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/combination-sum/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-combination-sum-ii",
+              "title": "Combination Sum II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/combination-sum-ii/",
+              "content_url": null
             }
           ]
         },
@@ -1133,6 +1637,27 @@
               "title": "Permutations II",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/permutations-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-permutation-sequence",
+              "title": "Permutation Sequence",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/permutation-sequence/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-letter-case-permutation",
+              "title": "Letter Case Permutation",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/letter-case-permutation/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1622",
+              "title": "Creating Strings",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1622",
               "content_url": null
             }
           ]
@@ -1167,6 +1692,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/sudoku-solver/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-n-queens-ii",
+              "title": "N-Queens II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/n-queens-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-restore-ip-addresses",
+              "title": "Restore IP Addresses",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/restore-ip-addresses/",
+              "content_url": null
             }
           ]
         }
@@ -1199,6 +1738,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/middle-of-the-linked-list/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-design-linked-list",
+              "title": "Design Linked List",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/design-linked-list/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-remove-linked-list-elements",
+              "title": "Remove Linked List Elements",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/remove-linked-list-elements/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-delete-node-in-a-linked-list",
+              "title": "Delete Node in a Linked List",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+              "content_url": null
             }
           ]
         },
@@ -1224,6 +1784,27 @@
               "title": "Reverse Linked List II",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/reverse-linked-list-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-swap-nodes-in-pairs",
+              "title": "Swap Nodes in Pairs",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-reverse-nodes-in-k-group",
+              "title": "Reverse Nodes in k-Group",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-rotate-list",
+              "title": "Rotate List",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/rotate-list/",
               "content_url": null
             }
           ]
@@ -1251,6 +1832,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/linked-list-cycle-ii/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-palindrome-linked-list",
+              "title": "Palindrome Linked List",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/palindrome-linked-list/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-reorder-list",
+              "title": "Reorder List",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/reorder-list/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-delete-the-middle-node-of-a-linked-list",
+              "title": "Delete the Middle Node of a Linked List",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+              "content_url": null
             }
           ]
         },
@@ -1276,6 +1878,27 @@
               "title": "Add Two Numbers",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/add-two-numbers/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-merge-in-between-linked-lists",
+              "title": "Merge In Between Linked Lists",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/merge-in-between-linked-lists/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-add-two-numbers-ii",
+              "title": "Add Two Numbers II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/add-two-numbers-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-copy-list-with-random-pointer",
+              "title": "Copy List with Random Pointer",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
               "content_url": null
             }
           ]
@@ -1309,6 +1932,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/implement-stack-using-queues/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-min-stack",
+              "title": "Min Stack",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/min-stack/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-design-circular-queue",
+              "title": "Design Circular Queue",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/design-circular-queue/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-design-circular-deque",
+              "title": "Design Circular Deque",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/design-circular-deque/",
+              "content_url": null
             }
           ]
         },
@@ -1334,6 +1978,27 @@
               "title": "Minimum Remove to Make Valid Parentheses",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-longest-valid-parentheses",
+              "title": "Longest Valid Parentheses",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/longest-valid-parentheses/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-add-to-make-parentheses-valid",
+              "title": "Minimum Add to Make Parentheses Valid",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-score-of-parentheses",
+              "title": "Score of Parentheses",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/score-of-parentheses/",
               "content_url": null
             }
           ]
@@ -1368,6 +2033,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-next-greater-element-ii",
+              "title": "Next Greater Element II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/next-greater-element-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-sum-of-subarray-minimums",
+              "title": "Sum of Subarray Minimums",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+              "content_url": null
             }
           ]
         },
@@ -1393,6 +2072,27 @@
               "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-shortest-subarray-with-sum-at-least-k",
+              "title": "Shortest Subarray with Sum at Least K",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-jump-game-vi",
+              "title": "Jump Game VI",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/jump-game-vi/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-constrained-subsequence-sum",
+              "title": "Constrained Subsequence Sum",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/constrained-subsequence-sum/",
               "content_url": null
             }
           ]
@@ -1426,6 +2126,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/number-of-1-bits/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-reverse-bits",
+              "title": "Reverse Bits",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/reverse-bits/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-bitwise-and-of-numbers-range",
+              "title": "Bitwise AND of Numbers Range",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/bitwise-and-of-numbers-range/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-number-complement",
+              "title": "Number Complement",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/number-complement/",
+              "content_url": null
             }
           ]
         },
@@ -1451,6 +2172,27 @@
               "title": "Maximum Product of Word Lengths",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/maximum-product-of-word-lengths/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-or",
+              "title": "Maximum OR",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-or/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-rows-covered-by-columns",
+              "title": "Maximum Rows Covered by Columns",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-rows-covered-by-columns/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-smallest-sufficient-team",
+              "title": "Smallest Sufficient Team",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/smallest-sufficient-team/",
               "content_url": null
             }
           ]
@@ -1485,6 +2227,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/single-number-iii/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-decode-xored-array",
+              "title": "Decode XORed Array",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/decode-xored-array/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-find-the-original-array-of-prefix-xor",
+              "title": "Find The Original Array of Prefix Xor",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/find-the-original-array-of-prefix-xor/",
+              "content_url": null
             }
           ]
         },
@@ -1510,6 +2266,27 @@
               "title": "Counting Bits",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/counting-bits/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-total-hamming-distance",
+              "title": "Total Hamming Distance",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/total-hamming-distance/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-sort-integers-by-the-number-of-1-bits",
+              "title": "Sort Integers by The Number of 1 Bits",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-bit-flips-to-convert-number",
+              "title": "Minimum Bit Flips to Convert Number",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
               "content_url": null
             }
           ]
@@ -1550,6 +2327,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/jump-game-ii/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-gas-station",
+              "title": "Gas Station",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/gas-station/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-wiggle-subsequence",
+              "title": "Wiggle Subsequence",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/wiggle-subsequence/",
+              "content_url": null
             }
           ]
         },
@@ -1575,6 +2366,27 @@
               "title": "Minimum Number of Arrows to Burst Balloons",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1629",
+              "title": "Movie Festival",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1629",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1630",
+              "title": "Tasks and Deadlines",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1630",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-partition-labels",
+              "title": "Partition Labels",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/partition-labels/",
               "content_url": null
             }
           ]
@@ -1602,6 +2414,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/boats-to-save-people/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-number-of-refueling-stops",
+              "title": "Minimum Number of Refueling Stops",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-number-of-refueling-stops/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-units-on-a-truck",
+              "title": "Maximum Units on a Truck",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-units-on-a-truck/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-furthest-building-you-can-reach",
+              "title": "Furthest Building You Can Reach",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/furthest-building-you-can-reach/",
+              "content_url": null
             }
           ]
         },
@@ -1627,6 +2460,27 @@
               "title": "Candy",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/candy/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-monotone-increasing-digits",
+              "title": "Monotone Increasing Digits",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/monotone-increasing-digits/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-remove-k-digits",
+              "title": "Remove K Digits",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/remove-k-digits/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-swap",
+              "title": "Maximum Swap",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-swap/",
               "content_url": null
             }
           ]
@@ -1659,6 +2513,27 @@
               "title": "Binary Tree Level Order Traversal",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-binary-tree-preorder-traversal",
+              "title": "Binary Tree Preorder Traversal",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-binary-tree-postorder-traversal",
+              "title": "Binary Tree Postorder Traversal",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-binary-tree-zigzag-level-order-traversal",
+              "title": "Binary Tree Zigzag Level Order Traversal",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
               "content_url": null
             }
           ]
@@ -1693,6 +2568,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/diameter-of-binary-tree/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-same-tree",
+              "title": "Same Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/same-tree/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-symmetric-tree",
+              "title": "Symmetric Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/symmetric-tree/",
+              "content_url": null
             }
           ]
         },
@@ -1719,6 +2608,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-path-sum-ii",
+              "title": "Path Sum II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/path-sum-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-binary-tree-maximum-path-sum",
+              "title": "Binary Tree Maximum Path Sum",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-lowest-common-ancestor-of-deepest-leaves",
+              "title": "Lowest Common Ancestor of Deepest Leaves",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/lowest-common-ancestor-of-deepest-leaves/",
+              "content_url": null
             }
           ]
         },
@@ -1744,6 +2654,27 @@
               "title": "Construct Binary Tree from Preorder and Inorder Traversal",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-construct-binary-tree-from-inorder-and-postorder-traversal",
+              "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-serialize-and-deserialize-binary-tree",
+              "title": "Serialize and Deserialize Binary Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-flatten-binary-tree-to-linked-list",
+              "title": "Flatten Binary Tree to Linked List",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
               "content_url": null
             }
           ]
@@ -1784,6 +2715,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/validate-binary-search-tree/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-construct-binary-search-tree-from-preorder-traversal",
+              "title": "Construct Binary Search Tree from Preorder Traversal",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-unique-binary-search-trees-ii",
+              "title": "Unique Binary Search Trees II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/unique-binary-search-trees-ii/",
+              "content_url": null
             }
           ]
         },
@@ -1809,6 +2754,27 @@
               "title": "Trim a Binary Search Tree",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/trim-a-binary-search-tree/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-balance-a-binary-search-tree",
+              "title": "Balance a Binary Search Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/balance-a-binary-search-tree/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-convert-sorted-array-to-binary-search-tree",
+              "title": "Convert Sorted Array to Binary Search Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-closest-nodes-queries-in-a-binary-search-tree",
+              "title": "Closest Nodes Queries in a Binary Search Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/closest-nodes-queries-in-a-binary-search-tree/",
               "content_url": null
             }
           ]
@@ -1836,6 +2802,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-range-sum-of-bst",
+              "title": "Range Sum of BST",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/range-sum-of-bst/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-absolute-difference-in-bst",
+              "title": "Minimum Absolute Difference in BST",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-absolute-difference-in-bst/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-binary-search-tree-to-greater-sum-tree",
+              "title": "Binary Search Tree to Greater Sum Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/",
+              "content_url": null
             }
           ]
         },
@@ -1861,6 +2848,27 @@
               "title": "Recover Binary Search Tree",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/recover-binary-search-tree/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-all-elements-in-two-binary-search-trees",
+              "title": "All Elements in Two Binary Search Trees",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/all-elements-in-two-binary-search-trees/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-convert-sorted-list-to-binary-search-tree",
+              "title": "Convert Sorted List to Binary Search Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-increasing-order-search-tree",
+              "title": "Increasing Order Search Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/increasing-order-search-tree/",
               "content_url": null
             }
           ]
@@ -1894,6 +2902,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/count-sorted-vowel-strings/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1072",
+              "title": "Two Knights",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1072",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1617",
+              "title": "Bit Strings",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1617",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-good-numbers",
+              "title": "Count Good Numbers",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-good-numbers/",
+              "content_url": null
             }
           ]
         },
@@ -1919,6 +2948,27 @@
               "title": "Pascal's Triangle II",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/pascals-triangle-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1079",
+              "title": "Binomial Coefficients",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1079",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1715",
+              "title": "Creating Strings II",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1715",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-number-of-ways-to-reorder-array-to-get-same-bst",
+              "title": "Number of Ways to Reorder Array to Get Same BST",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/",
               "content_url": null
             }
           ]
@@ -1946,6 +2996,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/ugly-number-iii/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-2185",
+              "title": "Prime Multiples",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/2185",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-2417",
+              "title": "Counting Coprime Pairs",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/2417",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-kth-smallest-amount-with-single-denomination-combination",
+              "title": "Kth Smallest Amount With Single Denomination Combination",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/",
+              "content_url": null
             }
           ]
         },
@@ -1972,6 +3043,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/distribute-candies-among-children-ii/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1716",
+              "title": "Distributing Apples",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1716",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-distribute-candies-to-people",
+              "title": "Distribute Candies to People",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/distribute-candies-to-people/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-distribute-money-to-maximum-children",
+              "title": "Distribute Money to Maximum Children",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/distribute-money-to-maximum-children/",
+              "content_url": null
             }
           ]
         },
@@ -1997,6 +3089,27 @@
               "title": "All Possible Full Binary Trees",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/all-possible-full-binary-trees/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1717",
+              "title": "Christmas Party",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1717",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-2413",
+              "title": "Counting Towers",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/2413",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1633",
+              "title": "Dice Combinations",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1633",
               "content_url": null
             }
           ]
@@ -2030,6 +3143,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-take-gifts-from-the-richest-pile",
+              "title": "Take Gifts From the Richest Pile",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/take-gifts-from-the-richest-pile/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximal-score-after-applying-k-operations",
+              "title": "Maximal Score After Applying K Operations",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximal-score-after-applying-k-operations/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-final-array-state-after-k-multiplication-operations-i",
+              "title": "Final Array State After K Multiplication Operations I",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i/",
+              "content_url": null
             }
           ]
         },
@@ -2055,6 +3189,27 @@
               "title": "K Closest Points to Origin",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-find-kth-largest-xor-coordinate-value",
+              "title": "Find Kth Largest XOR Coordinate Value",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/find-kth-largest-xor-coordinate-value/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-find-subsequence-of-length-k-with-the-largest-sum",
+              "title": "Find Subsequence of Length K With the Largest Sum",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/find-subsequence-of-length-k-with-the-largest-sum/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-kth-largest-sum-in-a-binary-tree",
+              "title": "Kth Largest Sum in a Binary Tree",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/kth-largest-sum-in-a-binary-tree/",
               "content_url": null
             }
           ]
@@ -2082,6 +3237,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-smallest-range-covering-elements-from-k-lists",
+              "title": "Smallest Range Covering Elements from K Lists",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-kth-smallest-element-in-a-sorted-matrix",
+              "title": "Kth Smallest Element in a Sorted Matrix",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-ugly-number-ii",
+              "title": "Ugly Number II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/ugly-number-ii/",
+              "content_url": null
             }
           ]
         },
@@ -2107,6 +3283,27 @@
               "title": "Sliding Window Median",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/sliding-window-median/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-ipo",
+              "title": "IPO",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/ipo/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-sequentially-ordinal-rank-tracker",
+              "title": "Sequentially Ordinal Rank Tracker",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/sequentially-ordinal-rank-tracker/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-total-cost-to-hire-k-workers",
+              "title": "Total Cost to Hire K Workers",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/total-cost-to-hire-k-workers/",
               "content_url": null
             }
           ]
@@ -2147,6 +3344,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/clone-graph/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1193",
+              "title": "Labyrinth",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1193",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1667",
+              "title": "Message Route",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1667",
+              "content_url": null
             }
           ]
         },
@@ -2172,6 +3383,27 @@
               "title": "Course Schedule II",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/course-schedule-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1669",
+              "title": "Round Trip",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1669",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1678",
+              "title": "Round Trip II",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1678",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1679",
+              "title": "Course Schedule",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1679",
               "content_url": null
             }
           ]
@@ -2206,6 +3438,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1671",
+              "title": "Shortest Routes I",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1671",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1672",
+              "title": "Shortest Routes II",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1672",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1195",
+              "title": "Flight Discount",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1195",
+              "content_url": null
             }
           ]
         },
@@ -2232,6 +3485,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1675",
+              "title": "Road Reparation",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1675",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1676",
+              "title": "Road Construction",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1676",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1666",
+              "title": "Building Roads",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1666",
+              "content_url": null
             }
           ]
         },
@@ -2257,6 +3531,34 @@
               "title": "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1683",
+              "title": "Planets and Kingdoms",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1683",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1682",
+              "title": "Flight Routes Check",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1682",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1695",
+              "title": "Police Chase",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1695",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1694",
+              "title": "Download Speed",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1694",
               "content_url": null
             }
           ]
@@ -2297,6 +3599,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/house-robber/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-house-robber-ii",
+              "title": "House Robber II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/house-robber-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-solving-questions-with-brainpower",
+              "title": "Solving Questions With Brainpower",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/solving-questions-with-brainpower/",
+              "content_url": null
             }
           ]
         },
@@ -2329,6 +3645,20 @@
               "title": "Longest Increasing Subsequence",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-word-break",
+              "title": "Word Break",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/word-break/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-perfect-squares",
+              "title": "Perfect Squares",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/perfect-squares/",
               "content_url": null
             }
           ]
@@ -2363,6 +3693,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/triangle/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-unique-paths-ii",
+              "title": "Unique Paths II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/unique-paths-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-cherry-pickup-ii",
+              "title": "Cherry Pickup II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/cherry-pickup-ii/",
+              "content_url": null
             }
           ]
         },
@@ -2395,6 +3739,20 @@
               "title": "Target Sum",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/target-sum/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-last-stone-weight-ii",
+              "title": "Last Stone Weight II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/last-stone-weight-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-ones-and-zeroes",
+              "title": "Ones and Zeroes",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/ones-and-zeroes/",
               "content_url": null
             }
           ]
@@ -2429,6 +3787,20 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/edit-distance/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-distinct-subsequences",
+              "title": "Distinct Subsequences",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/distinct-subsequences/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-ascii-delete-sum-for-two-strings",
+              "title": "Minimum ASCII Delete Sum for Two Strings",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/",
+              "content_url": null
             }
           ]
         },
@@ -2461,6 +3833,20 @@
               "title": "Burst Balloons",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/burst-balloons/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1097",
+              "title": "Removal Game",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1097",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-stone-game-ii",
+              "title": "Stone Game II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/stone-game-ii/",
               "content_url": null
             }
           ]
@@ -2502,6 +3888,13 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/count-of-integers/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-non-negative-integers-without-consecutive-ones",
+              "title": "Non-negative Integers without Consecutive Ones",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/non-negative-integers-without-consecutive-ones/",
+              "content_url": null
             }
           ]
         }
@@ -2534,6 +3927,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1753",
+              "title": "String Matching",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1753",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1732",
+              "title": "Finding Borders",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1732",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1733",
+              "title": "Finding Periods",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1733",
+              "content_url": null
             }
           ]
         },
@@ -2559,6 +3973,27 @@
               "title": "Minimum Time to Revert Word to Initial State II",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/minimum-time-to-revert-word-to-initial-state-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-2107",
+              "title": "String Functions",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/2107",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-prefix-and-suffix-pairs-ii",
+              "title": "Count Prefix and Suffix Pairs II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-time-to-revert-word-to-initial-state-i",
+              "title": "Minimum Time to Revert Word to Initial State I",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-time-to-revert-word-to-initial-state-i/",
               "content_url": null
             }
           ]
@@ -2586,6 +4021,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/longest-duplicate-substring/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-longest-happy-prefix",
+              "title": "Longest Happy Prefix",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/longest-happy-prefix/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-distinct-echo-substrings",
+              "title": "Distinct Echo Substrings",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/distinct-echo-substrings/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-longest-common-subpath",
+              "title": "Longest Common Subpath",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/longest-common-subpath/",
+              "content_url": null
             }
           ]
         },
@@ -2611,6 +4067,27 @@
               "title": "Shortest Palindrome",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/shortest-palindrome/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-palindromic-substrings",
+              "title": "Palindromic Substrings",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/palindromic-substrings/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-number-of-non-overlapping-palindrome-substrings",
+              "title": "Maximum Number of Non-overlapping Palindrome Substrings",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-product-of-the-length-of-two-palindromic-substrings",
+              "title": "Maximum Product of the Length of Two Palindromic Substrings",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-substrings/",
               "content_url": null
             }
           ]
@@ -2644,6 +4121,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/longest-word-in-dictionary/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-design-add-and-search-words-data-structure",
+              "title": "Design Add and Search Words Data Structure",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-implement-magic-dictionary",
+              "title": "Implement Magic Dictionary",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/implement-magic-dictionary/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-replace-words",
+              "title": "Replace Words",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/replace-words/",
+              "content_url": null
             }
           ]
         },
@@ -2669,6 +4167,27 @@
               "title": "Sum of Prefix Scores of Strings",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/sum-of-prefix-scores-of-strings/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-short-encoding-of-words",
+              "title": "Short Encoding of Words",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/short-encoding-of-words/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-camelcase-matching",
+              "title": "Camelcase Matching",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/camelcase-matching/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-counting-words-with-a-given-prefix",
+              "title": "Counting Words With a Given Prefix",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/counting-words-with-a-given-prefix/",
               "content_url": null
             }
           ]
@@ -2696,6 +4215,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/",
               "content_url": null
+            },
+            {
+              "stable_key": "lc-count-pairs-with-xor-in-a-range",
+              "title": "Count Pairs With XOR in a Range",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-pairs-with-xor-in-a-range/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-strong-pair-xor-ii",
+              "title": "Maximum Strong Pair XOR II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-strong-pair-xor-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-genetic-difference-query",
+              "title": "Maximum Genetic Difference Query",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-genetic-difference-query/",
+              "content_url": null
             }
           ]
         },
@@ -2721,6 +4261,27 @@
               "title": "Word Search II",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/word-search-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-concatenated-words",
+              "title": "Concatenated Words",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/concatenated-words/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-palindrome-pairs",
+              "title": "Palindrome Pairs",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/palindrome-pairs/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-word-break-ii",
+              "title": "Word Break II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/word-break-ii/",
               "content_url": null
             }
           ]
@@ -2754,6 +4315,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/count-of-range-sum/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1649",
+              "title": "Dynamic Range Minimum Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1649",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1650",
+              "title": "Range Xor Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1650",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1143",
+              "title": "Hotel Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1143",
+              "content_url": null
             }
           ]
         },
@@ -2779,6 +4361,27 @@
               "title": "Find Building Where Alice and Bob Can Meet",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/find-building-where-alice-and-bob-can-meet/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1190",
+              "title": "Subarray Sum Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1190",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-2206",
+              "title": "Pizzeria Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/2206",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-2166",
+              "title": "Prefix Sum Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/2166",
               "content_url": null
             }
           ]
@@ -2806,6 +4409,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/range-module/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1735",
+              "title": "Range Updates and Sums",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1735",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1736",
+              "title": "Polynomial Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1736",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-my-calendar-ii",
+              "title": "My Calendar II",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/my-calendar-ii/",
+              "content_url": null
             }
           ]
         },
@@ -2831,6 +4455,27 @@
               "title": "My Calendar III",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/my-calendar-iii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1749",
+              "title": "List Removals",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1749",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1737",
+              "title": "Range Queries and Copies",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1737",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-peaks-in-array",
+              "title": "Peaks in Array",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/peaks-in-array/",
               "content_url": null
             }
           ]
@@ -2864,6 +4509,27 @@
               "kind": "practice",
               "source_url": "https://codeforces.com/problemset/problem/1354/D",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-2163",
+              "title": "Josephus Problem II",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/2163",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1144",
+              "title": "Salary Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1144",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-queries-on-a-permutation-with-key",
+              "title": "Queries on a Permutation With Key",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/queries-on-a-permutation-with-key/",
+              "content_url": null
             }
           ]
         },
@@ -2889,6 +4555,27 @@
               "title": "Create Sorted Array through Instructions (Fenwick approach)",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/create-sorted-array-through-instructions/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1648",
+              "title": "Dynamic Range Sum Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1648",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1739",
+              "title": "Forest Queries II",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1739",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-number-of-teams",
+              "title": "Count Number of Teams",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-number-of-teams/",
               "content_url": null
             }
           ]
@@ -2916,6 +4603,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/shifting-letters-ii/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1651",
+              "title": "Range Update Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1651",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-increment-submatrices-by-one",
+              "title": "Increment Submatrices by One",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/increment-submatrices-by-one/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-number-of-k-consecutive-bit-flips",
+              "title": "Minimum Number of K Consecutive Bit Flips",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-number-of-k-consecutive-bit-flips/",
+              "content_url": null
             }
           ]
         },
@@ -2941,6 +4649,27 @@
               "title": "Reverse Pairs (Fenwick approach)",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/reverse-pairs/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1734",
+              "title": "Distinct Values Queries",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1734",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-good-triplets-in-an-array",
+              "title": "Count Good Triplets in an Array",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-good-triplets-in-an-array/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-number-of-pairs-satisfying-inequality",
+              "title": "Number of Pairs Satisfying Inequality",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/number-of-pairs-satisfying-inequality/",
               "content_url": null
             }
           ]
@@ -2974,6 +4703,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/car-pooling/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1619",
+              "title": "Restaurant Customers",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1619",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-points-that-intersect-with-cars",
+              "title": "Points That Intersect With Cars",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/points-that-intersect-with-cars/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-days-without-meetings",
+              "title": "Count Days Without Meetings",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-days-without-meetings/",
+              "content_url": null
             }
           ]
         },
@@ -2999,6 +4749,27 @@
               "title": "Describe the Painting",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/describe-the-painting/",
+              "content_url": null
+            },
+            {
+              "stable_key": "cses-1164",
+              "title": "Room Allocation",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1164",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-the-number-of-the-smallest-unoccupied-chair",
+              "title": "The Number of the Smallest Unoccupied Chair",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/the-number-of-the-smallest-unoccupied-chair/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-number-of-events-that-can-be-attended",
+              "title": "Maximum Number of Events That Can Be Attended",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/",
               "content_url": null
             }
           ]
@@ -3026,6 +4797,27 @@
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/the-skyline-problem/",
               "content_url": null
+            },
+            {
+              "stable_key": "cses-1163",
+              "title": "Traffic Lights",
+              "kind": "practice",
+              "source_url": "https://cses.fi/problemset/task/1163",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-minimum-interval-to-include-each-query",
+              "title": "Minimum Interval to Include Each Query",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-closest-room",
+              "title": "Closest Room",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/closest-room/",
+              "content_url": null
             }
           ]
         },
@@ -3051,6 +4843,27 @@
               "title": "Rectangle Area II",
               "kind": "practice",
               "source_url": "https://leetcode.com/problems/rectangle-area-ii/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-number-of-rectangles-containing-each-point",
+              "title": "Count Number of Rectangles Containing Each Point",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-number-of-rectangles-containing-each-point/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-maximum-sum-queries",
+              "title": "Maximum Sum Queries",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/maximum-sum-queries/",
+              "content_url": null
+            },
+            {
+              "stable_key": "lc-count-integers-in-intervals",
+              "title": "Count Integers in Intervals",
+              "kind": "practice",
+              "source_url": "https://leetcode.com/problems/count-integers-in-intervals/",
               "content_url": null
             }
           ]

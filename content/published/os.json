@@ -1,0 +1,1086 @@
+{
+  "manifest_version": 1,
+  "slug": "os",
+  "steps": [
+    {
+      "stable_key": "processes-and-kernel-boundaries",
+      "title": "Processes and kernel boundaries",
+      "topics": [
+        {
+          "stable_key": "processes-and-address-spaces",
+          "title": "Processes and address spaces",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate a running process, a program file, its virtual address space, and kernel-maintained state.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a program on disk with a running process and give examples of per-process state.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why can two processes use the same virtual address without necessarily accessing the same physical memory?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Explain what must be saved and restored when the CPU switches between two processes.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "fork-exec-and-process-exit",
+          "title": "Fork, exec, and process exit",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Trace process creation and replacement, inherited descriptors, and parent-child coordination.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare fork and exec: which creates a process, and which replaces a program image?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Assuming both forks succeed, how many processes result from two unconditional fork calls?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Explain zombies, wait, and why reaping an exited child differs from terminating a running child.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "system-calls-and-privilege-changes",
+          "title": "System calls and privilege changes",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish a system call, interrupt, trap, and scheduler context switch.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why does changing from user mode to kernel mode not necessarily switch to another process?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace the major steps of a user process making a read system call.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How do a timer interrupt and restricted hardware operations help the OS regain control of the CPU?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "cpu-scheduling",
+      "title": "CPU scheduling",
+      "topics": [
+        {
+          "stable_key": "scheduling-metrics-and-basic-policies",
+          "title": "Scheduling metrics and basic policies",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare turnaround, response, waiting time, fairness, and assumptions about job lengths.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare FCFS, shortest-job-first, and round-robin for interactive and batch workloads.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "With zero switch cost, compute FCFS turnaround for jobs arriving at time zero with bursts 5, 2, and 1.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can a short time quantum improve response while increasing scheduling overhead?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "priorities-and-feedback-queues",
+          "title": "Priorities and feedback queues",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Explain starvation, priority aging, feedback, and the workload assumptions behind scheduling rules.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why can strict priority scheduling starve a runnable low-priority process?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace how a CPU-bound job and a frequently blocking job move through a feedback-queue policy.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What behavior could game a naive MLFQ policy, and how do accounting and periodic boosts help?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "multicore-scheduling",
+          "title": "Multicore scheduling",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Balance parallelism, cache affinity, load distribution, and synchronization overhead.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare one shared run queue with per-core run queues.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why can moving a thread between cores hurt performance even when it balances runnable work?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can adding cores fail to improve an application dominated by one contended lock?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "threads-and-synchronization",
+      "title": "Threads and synchronization",
+      "topics": [
+        {
+          "stable_key": "thread-state-and-shared-state",
+          "title": "Thread state and shared state",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Identify which resources threads share and which execution state remains thread-local.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Which parts of a process are normally shared by threads, and which include per-thread state?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain why incrementing a shared integer is not automatically an atomic operation.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare a thread pool with creating a new thread for every incoming request.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "critical-sections-and-locks",
+          "title": "Critical sections and locks",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Protect invariants across multiple operations and distinguish mutual exclusion from fairness.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What invariant does a mutex protect when transferring items between two shared queues?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Construct an interleaving where two threads lose an update to an unprotected counter.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare spinning and blocking when lock hold time and available CPU cores vary.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "condition-variables",
+          "title": "Condition variables",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Wait for predicates under a mutex and recheck conditions after waking.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why should a condition-variable wait normally be enclosed in a while loop?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Sketch producer-consumer coordination for a bounded queue with separate empty and full conditions.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can checking a predicate outside the mutex cause a missed notification or incorrect behavior?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "coordination-and-deadlocks",
+      "title": "Coordination and deadlocks",
+      "topics": [
+        {
+          "stable_key": "semaphores-and-signaling",
+          "title": "Semaphores and signaling",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish resource counting from mutex ownership and specify initial semaphore values.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a binary semaphore, a counting semaphore, and a mutex.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Choose initial semaphore values for a bounded buffer with capacity five.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you use a semaphore to limit an otherwise concurrent worker pool to three active tasks?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "deadlock-conditions",
+          "title": "Deadlock conditions",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Identify circular waiting and compare prevention, avoidance, detection, and recovery.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain the four necessary deadlock conditions using two threads and two locks.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Change a two-lock acquisition protocol to prevent a circular wait.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare deadlock, livelock, and starvation using observable application behavior.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "concurrent-data-structure-reasoning",
+          "title": "Concurrent data-structure reasoning",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Specify ownership, compound operations, and a valid observation point for shared structures.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why can checking whether a queue is empty and then removing an item still race?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design a thread-safe get-or-create operation that cannot create two instances for the same key.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What tradeoffs arise between one coarse lock and several finer locks around a shared map?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "virtual-memory-mechanisms",
+      "title": "Virtual memory mechanisms",
+      "topics": [
+        {
+          "stable_key": "address-translation-and-protection",
+          "title": "Address translation and protection",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish virtual and physical addresses and identify the boundaries of a process address space.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why does virtual memory provide both an abstraction and a protection boundary?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "For a 4 KiB page, divide a virtual address into its page number and 12-bit offset.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What happens when a process accesses an unmapped page rather than a mapped but nonresident page?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "paging-and-page-tables",
+          "title": "Paging and page tables",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Map pages to frames and compare page-table memory cost with address-space coverage.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare internal fragmentation in paging with external fragmentation in contiguous allocation.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Estimate the entries in a single-level page table for a 32-bit address space and 4 KiB pages.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why do multilevel page tables save memory for sparse address spaces?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "tlbs-and-translation-overhead",
+          "title": "TLBs and translation overhead",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Explain translation caching, address-space identifiers, and misses without confusing them with page faults.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a TLB miss with a page fault: can one happen without the other?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace a memory access that misses in the TLB but finds a valid resident page-table entry.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can a context switch and page-size choice affect TLB behavior?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "memory-policy-and-allocation",
+      "title": "Memory policy and allocation",
+      "topics": [
+        {
+          "stable_key": "demand-paging-and-copy-on-write",
+          "title": "Demand paging and copy-on-write",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate resident pages, backing storage, fault handling, and deferred copying.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Trace the steps needed to service a page fault for a valid page stored on disk.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain how copy-on-write changes the cost of fork when the child soon calls exec.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why might a process be terminated when memory is exhausted even though virtual addresses remain available?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "replacement-and-working-sets",
+          "title": "Replacement and working sets",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare replacement policies and recognize thrashing as a workload-memory mismatch.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare FIFO, LRU, and the optimal offline replacement policy.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace FIFO and LRU with three frames for references 1, 2, 3, 1, 4, 2.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can increasing the number of runnable memory-intensive processes reduce useful throughput?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "allocators-and-fragmentation",
+          "title": "Allocators and fragmentation",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish allocating virtual pages from managing smaller allocations inside them.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare first-fit, best-fit, and size-class allocation for a heap with variable-size requests.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain how coalescing adjacent free blocks can help external fragmentation.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can freeing application objects fail to immediately reduce the process memory reported by the OS?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "devices-and-storage-performance",
+      "title": "Devices and storage performance",
+      "topics": [
+        {
+          "stable_key": "interrupts-polling-and-dma",
+          "title": "Interrupts, polling, and DMA",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Trace device completion and identify where CPU work, waiting, and transfer occur.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare polling with interrupts for a device under light and heavy load.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain what DMA changes about transferring a large buffer between a device and memory.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can a driver still need synchronization even when the device performs the data transfer?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "disks-and-ssd-behavior",
+          "title": "Disks and SSD behavior",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Connect access patterns to seek costs, locality, write amplification, and storage media.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why are many small random reads expensive on a spinning disk compared with a sequential scan?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare the mechanical costs of an HDD with the erase-before-rewrite behavior of flash storage.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why should an SSD benchmark include sustained writes rather than only a short empty-drive test?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "caching-and-write-completion",
+          "title": "Caching and write completion",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish buffered writes, cache eviction, durable storage, and explicit synchronization.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why does a successful write call not always mean bytes have reached durable storage?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare application buffering, the page cache, and a storage device's internal cache.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Which failures should a log writer consider before claiming an acknowledged record is durable?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "file-systems-and-naming",
+      "title": "File systems and naming",
+      "topics": [
+        {
+          "stable_key": "files-descriptors-and-directories",
+          "title": "Files, descriptors, and directories",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate file contents, path names, metadata, directory entries, and open-file state.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a file descriptor, a file path, and an inode.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "What happens to an open file when its directory entry is unlinked?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How do a hard link and a symbolic link differ when the original path is removed?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "allocation-and-metadata",
+          "title": "Allocation and metadata",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Trace block mapping and reason about small files, large files, and metadata access.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare contiguous, linked, and indexed file-block allocation.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace the metadata lookups needed to open /home/student/notes.txt from the root directory.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can storing many tiny files be expensive even when their total contents are small?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "sharing-and-concurrent-file-access",
+          "title": "Sharing and concurrent file access",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Reason about descriptor inheritance, offsets, and atomic operations in concurrent workflows.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "How can inherited file descriptors make a parent and child share an open-file offset?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare two processes appending through separate opens with two processes sharing one open file description.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why is checking that a file does not exist and then creating it as two separate steps unsafe?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "crash-consistency-and-availability",
+      "title": "Crash consistency and availability",
+      "topics": [
+        {
+          "stable_key": "journaling-and-ordered-updates",
+          "title": "Journaling and ordered updates",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Protect related metadata changes and distinguish a committed journal entry from all possible durability guarantees.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why can a crash between two metadata writes leave a file system inconsistent?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain how a write-ahead journal makes a multi-block metadata update recoverable.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare metadata journaling with journaling both file data and metadata.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "recovery-and-integrity-checks",
+          "title": "Recovery and integrity checks",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Recover structural consistency without assuming every recent user write can be reconstructed.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What can a consistency checker detect after a crash, and what user data might still be lost?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain the purpose of replaying committed journal records after restarting.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why are regular backups still needed when a filesystem uses journaling?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf"
+            }
+          ]
+        },
+        {
+          "stable_key": "raid-and-failure-domains",
+          "title": "RAID and failure domains",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish redundancy, capacity, performance, rebuild risk, and independent backup copies.",
+              "kind": "concept",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare RAID 0, RAID 1, and parity-based RAID in terms of usable capacity and disk-failure tolerance.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why can a disk-array rebuild increase exposure to another failure?",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Explain why RAID does not protect against every accidental deletion or application-level corruption.",
+              "kind": "practice",
+              "source_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf",
+              "content_url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "practical-systems-reasoning",
+      "title": "Practical systems reasoning",
+      "topics": [
+        {
+          "stable_key": "virtual-machines-and-containers",
+          "title": "Virtual machines and containers",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish hardware virtualization from process isolation that shares a host kernel.",
+              "kind": "concept",
+              "source_url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+              "content_url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a virtual machine with a container in terms of kernel boundary and resource isolation.",
+              "kind": "practice",
+              "source_url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+              "content_url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why can two containers use the same port internally while exposing different host ports?",
+              "kind": "practice",
+              "source_url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+              "content_url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What can a container memory limit change about an application's behavior under load?",
+              "kind": "practice",
+              "source_url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+              "content_url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/"
+            }
+          ]
+        },
+        {
+          "stable_key": "permissions-and-least-privilege",
+          "title": "Permissions and least privilege",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Explain user identity, access permissions, and narrowly scoped privileged operations.",
+              "kind": "concept",
+              "source_url": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+              "content_url": "https://man7.org/linux/man-pages/man7/capabilities.7.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare file ownership permissions with a process capability that authorizes a privileged operation.",
+              "kind": "practice",
+              "source_url": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+              "content_url": "https://man7.org/linux/man-pages/man7/capabilities.7.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why should a service avoid running as an unrestricted administrator when it only needs one privilege?",
+              "kind": "practice",
+              "source_url": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+              "content_url": "https://man7.org/linux/man-pages/man7/capabilities.7.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can inherited permissions and open descriptors affect the security boundary of a child process?",
+              "kind": "practice",
+              "source_url": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+              "content_url": "https://man7.org/linux/man-pages/man7/capabilities.7.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "performance-investigation",
+          "title": "Performance investigation",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use process, thread, memory, and I/O evidence to distinguish bottlenecks before changing code.",
+              "kind": "concept",
+              "source_url": "https://man7.org/linux/man-pages/man5/proc.5.html",
+              "content_url": "https://man7.org/linux/man-pages/man5/proc.5.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "A service is slow with low CPU usage. Which blocking, storage, and memory signals would you inspect?",
+              "kind": "practice",
+              "source_url": "https://man7.org/linux/man-pages/man5/proc.5.html",
+              "content_url": "https://man7.org/linux/man-pages/man5/proc.5.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would you distinguish a growing memory leak from a bounded cache using repeated observations?",
+              "kind": "practice",
+              "source_url": "https://man7.org/linux/man-pages/man5/proc.5.html",
+              "content_url": "https://man7.org/linux/man-pages/man5/proc.5.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Explain a high-level investigation of many context switches and poor throughput after increasing thread count.",
+              "kind": "practice",
+              "source_url": "https://man7.org/linux/man-pages/man5/proc.5.html",
+              "content_url": "https://man7.org/linux/man-pages/man5/proc.5.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

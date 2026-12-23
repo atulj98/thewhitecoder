@@ -32,6 +32,10 @@ import SheetPage from "../src/pages/SheetPage";
 import type { Account, Progress } from "../src/api/account";
 import type { SheetDetail } from "../src/api/sheets";
 
+const syntaxPracticeCount = manifest.steps[0].topics[0].items.filter(
+  (item) => item.kind === "practice",
+).length;
+
 afterEach(() => vi.useRealTimers());
 
 describe("Programming example correctness", () => {
@@ -360,7 +364,7 @@ describe("Learn → visualize → practice", () => {
       screen.getAllByRole("button", {
         name: /Read lesson for Language syntax/,
       }),
-    ).toHaveLength(3);
+    ).toHaveLength(syntaxPracticeCount);
     expect(
       requests.some(
         (request) =>
@@ -373,7 +377,10 @@ describe("Learn → visualize → practice", () => {
     const user = openWorkspace();
     await screen.findByRole("article");
     await user.click(
-      screen.getByRole("button", { name: "Practice (3)", exact: true }),
+      screen.getByRole("button", {
+        name: `Practice (${syntaxPracticeCount})`,
+        exact: true,
+      }),
     );
     await screen.findByRole("checkbox", { name: "Mark Watermelon complete" });
     await user.click(screen.getByRole("button", { name: "Browser back" }));
@@ -456,7 +463,10 @@ describe("Learn → visualize → practice", () => {
     );
     await screen.findByRole("article");
     await user.click(
-      screen.getByRole("button", { name: "Practice (3)", exact: true }),
+      screen.getByRole("button", {
+        name: `Practice (${syntaxPracticeCount})`,
+        exact: true,
+      }),
     );
     await waitFor(() =>
       expect(

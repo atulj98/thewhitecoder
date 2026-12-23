@@ -1,0 +1,1100 @@
+{
+  "manifest_version": 1,
+  "slug": "system-design",
+  "steps": [
+    {
+      "stable_key": "requirements-and-estimation",
+      "title": "Requirements and estimation",
+      "topics": [
+        {
+          "stable_key": "scope-and-quality-requirements",
+          "title": "Scope and quality requirements",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Start with users, operations, invariants, latency, availability, and explicit exclusions.",
+              "kind": "concept",
+              "source_url": "https://sre.google/sre-book/service-level-objectives/",
+              "content_url": "https://sre.google/sre-book/service-level-objectives/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "For a URL shortener, separate functional requirements from latency, availability, and retention requirements.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/service-level-objectives/",
+              "content_url": "https://sre.google/sre-book/service-level-objectives/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Which questions would you ask before designing chat for a classroom versus a global messaging product?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/service-level-objectives/",
+              "content_url": "https://sre.google/sre-book/service-level-objectives/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you identify requirements that conflict instead of promising every property at once?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/service-level-objectives/",
+              "content_url": "https://sre.google/sre-book/service-level-objectives/"
+            }
+          ]
+        },
+        {
+          "stable_key": "capacity-and-back-of-the-envelope-estimates",
+          "title": "Capacity and back-of-the-envelope estimates",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "State units, peak factors, retention, replication, and uncertainty before calculating capacity.",
+              "kind": "concept",
+              "source_url": "https://sre.google/sre-book/handling-overload/",
+              "content_url": "https://sre.google/sre-book/handling-overload/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Estimate average requests per second for a service receiving 8.64 million requests per day.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/handling-overload/",
+              "content_url": "https://sre.google/sre-book/handling-overload/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Estimate raw storage for 10 million daily events averaging 500 bytes and retained for 30 days.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/handling-overload/",
+              "content_url": "https://sre.google/sre-book/handling-overload/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would peak traffic, index overhead, replication, and safety margin change a first capacity estimate?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/handling-overload/",
+              "content_url": "https://sre.google/sre-book/handling-overload/"
+            }
+          ]
+        },
+        {
+          "stable_key": "api-contracts-and-boundaries",
+          "title": "API contracts and boundaries",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Define operations, identities, errors, pagination, and idempotency before selecting infrastructure.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design create, read, and expire operations for a short-link API.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Specify an order-creation contract that distinguishes validation failure from an unknown outcome after timeout.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How do versioning and backward compatibility influence the public API during gradual deployment?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "service-foundations",
+      "title": "Service foundations",
+      "topics": [
+        {
+          "stable_key": "stateless-application-scaling",
+          "title": "Stateless application scaling",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate request processing from durable state and identify where sessions and coordination live.",
+              "kind": "concept",
+              "source_url": "https://sre.google/sre-book/simplicity/",
+              "content_url": "https://sre.google/sre-book/simplicity/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What state must move out of process memory before adding interchangeable API instances?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/simplicity/",
+              "content_url": "https://sre.google/sre-book/simplicity/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare a modular monolith with early microservices for a small engineering team.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/simplicity/",
+              "content_url": "https://sre.google/sre-book/simplicity/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can adding stateless servers fail to improve throughput when the database is saturated?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/simplicity/",
+              "content_url": "https://sre.google/sre-book/simplicity/"
+            }
+          ]
+        },
+        {
+          "stable_key": "load-balancing-and-service-discovery",
+          "title": "Load balancing and service discovery",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Define health, routing, connection behavior, and overload handling at each balancing layer.",
+              "kind": "concept",
+              "source_url": "https://sre.google/sre-book/load-balancing-frontend/",
+              "content_url": "https://sre.google/sre-book/load-balancing-frontend/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare round-robin, least-connections, and locality-aware routing for a request-heavy service.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/load-balancing-frontend/",
+              "content_url": "https://sre.google/sre-book/load-balancing-frontend/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would you detect an instance that answers health checks but fails real requests?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/load-balancing-frontend/",
+              "content_url": "https://sre.google/sre-book/load-balancing-frontend/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What changes when long-lived WebSocket connections pass through a load balancer?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/load-balancing-frontend/",
+              "content_url": "https://sre.google/sre-book/load-balancing-frontend/"
+            }
+          ]
+        },
+        {
+          "stable_key": "caching-and-invalidation",
+          "title": "Caching and invalidation",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "State what is cached, its key, freshness budget, failure behavior, and source of truth.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare cache-aside with write-through behavior for a product-detail service.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design a cache key that separates tenants, permissions, locale, and data version where necessary.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you handle a hot-key cache miss storm without sending every request to the origin?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "data-model-and-access-paths",
+      "title": "Data model and access paths",
+      "topics": [
+        {
+          "stable_key": "storage-selection",
+          "title": "Storage selection",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Choose stores from access patterns, consistency needs, update behavior, and operational constraints.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare relational, key-value, document, and object storage for a media-sharing application.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Choose a source of truth for bookings that must prevent selling the same seat twice.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why should a system avoid selecting a database solely because another large company uses it?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview"
+            }
+          ]
+        },
+        {
+          "stable_key": "partition-keys-and-hotspots",
+          "title": "Partition keys and hotspots",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distribute load while preserving useful locality and acknowledging cross-partition work.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare hashing user_id with partitioning by time for a high-volume event service.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would you detect and mitigate a single celebrity or tenant dominating one partition?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Describe a resharding plan that keeps old and new readers compatible during data movement.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding"
+            }
+          ]
+        },
+        {
+          "stable_key": "indexes-and-read-models",
+          "title": "Indexes and read models",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Make read amplification, write amplification, materialization, and synchronization lag explicit.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design a read model for finding recent orders by customer without scanning every order.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare updating a search index synchronously with publishing changes asynchronously.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you rebuild a derived read model without losing changes arriving during the rebuild?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "consistency-and-distributed-state",
+      "title": "Consistency and distributed state",
+      "topics": [
+        {
+          "stable_key": "replication-and-read-guarantees",
+          "title": "Replication and read guarantees",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "State acknowledgment, lag, read-your-writes, and failover behavior for replicated data.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels",
+              "content_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare eventual consistency with a guarantee that a user can immediately read their own completed write.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels",
+              "content_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels"
+            },
+            {
+              "stable_key": "apply",
+              "title": "A user edits a profile and then reads a stale replica. Propose a strategy and its limitations.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels",
+              "content_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels"
+            },
+            {
+              "stable_key": "reason",
+              "title": "During a network partition, explain the tension between availability and linearizable operations.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels",
+              "content_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels"
+            }
+          ]
+        },
+        {
+          "stable_key": "consensus-and-leader-coordination",
+          "title": "Consensus and leader coordination",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use a coordination service for narrowly defined critical state and reason about quorum and failure assumptions.",
+              "kind": "concept",
+              "source_url": "https://sre.google/sre-book/managing-critical-state/",
+              "content_url": "https://sre.google/sre-book/managing-critical-state/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What problem does distributed consensus solve beyond copying data to several nodes?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/managing-critical-state/",
+              "content_url": "https://sre.google/sre-book/managing-critical-state/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why can two independently elected leaders both accepting writes violate a single-writer invariant?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/managing-critical-state/",
+              "content_url": "https://sre.google/sre-book/managing-critical-state/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can a fencing token help reject work performed by a stale lock holder?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/managing-critical-state/",
+              "content_url": "https://sre.google/sre-book/managing-critical-state/"
+            }
+          ]
+        },
+        {
+          "stable_key": "cross-service-transactions",
+          "title": "Cross-service transactions",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare atomic local transactions with compensating workflows and explicit intermediate states.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Model order, payment, and inventory as a saga with visible intermediate states.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga"
+            },
+            {
+              "stable_key": "apply",
+              "title": "What compensation is appropriate if payment succeeds but inventory reservation fails?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why does a compensation step need its own idempotency and failure handling?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "asynchronous-work-and-delivery",
+      "title": "Asynchronous work and delivery",
+      "topics": [
+        {
+          "stable_key": "queues-and-publish-subscribe",
+          "title": "Queues and publish-subscribe",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate work distribution from event fan-out and explain ordering and acknowledgment.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a queue consumed by one worker per job with an event delivered to several independent services.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Choose a partition key when all events for one order must be processed in order.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you handle a poison message without blocking the entire stream indefinitely?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber"
+            }
+          ]
+        },
+        {
+          "stable_key": "idempotency-and-duplicate-work",
+          "title": "Idempotency and duplicate work",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Protect business effects against repeated requests and distinguish delivery from processing guarantees.",
+              "kind": "concept",
+              "source_url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+              "content_url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why does at-least-once delivery require consumers to expect duplicate messages?",
+              "kind": "practice",
+              "source_url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+              "content_url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design an idempotency record for a payment request, including concurrent repeats of the same key.",
+              "kind": "practice",
+              "source_url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+              "content_url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What must happen if the same idempotency key is reused with a different request payload?",
+              "kind": "practice",
+              "source_url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+              "content_url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/"
+            }
+          ]
+        },
+        {
+          "stable_key": "retries-and-backpressure",
+          "title": "Retries and backpressure",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Bound retries, use deadlines, and keep overloaded dependencies from receiving amplified traffic.",
+              "kind": "concept",
+              "source_url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+              "content_url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare immediate retries with exponential backoff and jitter after a dependency failure.",
+              "kind": "practice",
+              "source_url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+              "content_url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "A queue grows faster than workers can drain it. Identify admission-control and scaling options.",
+              "kind": "practice",
+              "source_url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+              "content_url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can retries at several nested service layers multiply load during an outage?",
+              "kind": "practice",
+              "source_url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+              "content_url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "reliability-and-operations",
+      "title": "Reliability and operations",
+      "topics": [
+        {
+          "stable_key": "slis-slos-and-observability",
+          "title": "SLIs, SLOs, and observability",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Measure user-visible success and latency, and connect objectives to actionable operational signals.",
+              "kind": "concept",
+              "source_url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+              "content_url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Choose a success-rate SLI and latency SLI for a checkout service.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/service-level-objectives/",
+              "content_url": "https://sre.google/sre-book/service-level-objectives/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "For a time-based 99.9% availability target, estimate the error budget in a 30-day month.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/service-level-objectives/",
+              "content_url": "https://sre.google/sre-book/service-level-objectives/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare an alert based only on CPU utilization with an alert based on user-visible failures.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+              "content_url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://sre.google/sre-book/service-level-objectives/",
+              "content_url": "https://sre.google/sre-book/service-level-objectives/"
+            }
+          ]
+        },
+        {
+          "stable_key": "isolation-and-graceful-degradation",
+          "title": "Isolation and graceful degradation",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Prevent one failed dependency from exhausting unrelated capacity.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a timeout, circuit breaker, and bulkhead as responses to a failing dependency.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design a product page that remains useful when recommendations are unavailable.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What prevents a recovery surge from immediately overwhelming a dependency that has just returned?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
+            }
+          ]
+        },
+        {
+          "stable_key": "recovery-and-regional-failure",
+          "title": "Recovery and regional failure",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Specify recovery objectives, data-loss assumptions, and tested restoration paths.",
+              "kind": "concept",
+              "source_url": "https://sre.google/sre-book/data-integrity/",
+              "content_url": "https://sre.google/sre-book/data-integrity/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Define RPO and RTO for an order system and explain how they affect the replication and backup plan.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/data-integrity/",
+              "content_url": "https://sre.google/sre-book/data-integrity/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would you verify that restoring a backup recreates a usable and internally consistent service?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/data-integrity/",
+              "content_url": "https://sre.google/sre-book/data-integrity/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What must be decided before routing writes to another region after the primary becomes unreachable?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/data-integrity/",
+              "content_url": "https://sre.google/sre-book/data-integrity/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "api-delivery-and-large-payloads",
+      "title": "API delivery and large payloads",
+      "topics": [
+        {
+          "stable_key": "rate-limits-and-fairness",
+          "title": "Rate limits and fairness",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Specify who is limited, the unit being counted, burst allowance, and failure behavior.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a token bucket with a fixed-window rate limit for a public API.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design limits that protect both a shared service and each individual tenant.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How should a distributed rate limiter behave when its coordination store is unavailable?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern"
+            }
+          ]
+        },
+        {
+          "stable_key": "pagination-and-asynchronous-apis",
+          "title": "Pagination and asynchronous APIs",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use stable cursors and explicit job states for operations that outlive one request.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare offset and cursor pagination for a rapidly changing activity feed.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design submit, poll, cancel, and result operations for a long-running report job.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you prevent an opaque cursor from silently changing meaning after a data-model update?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+            }
+          ]
+        },
+        {
+          "stable_key": "files-and-media-delivery",
+          "title": "Files and media delivery",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate large payload storage from metadata and make upload completion and authorization explicit.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design direct-to-object-storage uploads while keeping file ownership and metadata in the application.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How do you handle a successful file upload whose corresponding metadata write fails?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare storing large media in a queue message with passing a short reference to stored content.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "design-case-studies-communication",
+      "title": "Design case studies: communication",
+      "topics": [
+        {
+          "stable_key": "url-shortener",
+          "title": "URL shortener",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Discuss identifiers, redirect lookup, expiry, traffic skew, and abuse controls as separate choices.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design a short-link service and identify the source of truth, unique-key rule, and redirect read path.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would expiry, custom aliases, and a sudden viral link change your first design?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Where would you collect analytics so redirect latency does not depend on analytics availability?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside"
+            }
+          ]
+        },
+        {
+          "stable_key": "notification-pipeline",
+          "title": "Notification pipeline",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Represent preferences and delivery status while separating business events from provider calls.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design a service that sends order updates over email, SMS, and push notifications.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Handle duplicate events, a provider outage, and recipients who change their preferences.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you distinguish accepted by a provider, delivered, and actually read by a recipient?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber"
+            }
+          ]
+        },
+        {
+          "stable_key": "chat-and-presence",
+          "title": "Chat and presence",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate durable messages, live connections, ordering, acknowledgments, and approximate presence.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design one-to-one chat with offline delivery and per-conversation message ordering.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would reconnecting clients recover missed messages without duplicating visible messages?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why should online presence have an expiry rule rather than rely on a permanent connected flag?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "design-case-studies-discovery-and-commerce",
+      "title": "Design case studies: discovery and commerce",
+      "topics": [
+        {
+          "stable_key": "feed-generation",
+          "title": "Feed generation",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare push and pull fan-out and specify freshness, ordering, and expensive high-fanout users.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare generating a feed on read with precomputing inbox entries when authors publish.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would a user with millions of followers change a fan-out-on-write design?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What happens to cached or materialized feed entries when a post is removed or permissions change?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view"
+            }
+          ]
+        },
+        {
+          "stable_key": "search-and-autocomplete",
+          "title": "Search and autocomplete",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate source data, index updates, query serving, ranking, and freshness.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design autocomplete from query prefixes and identify where candidates and ranking scores are stored.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would you update a search index while continuing to serve queries during a full rebuild?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What metrics distinguish fast responses from relevant and useful search results?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs"
+            }
+          ]
+        },
+        {
+          "stable_key": "booking-and-inventory",
+          "title": "Booking and inventory",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Protect scarce-resource invariants and define reservation, expiry, payment, and cancellation states.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design seat booking so two concurrent requests cannot both confirm the same seat.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Model a temporary reservation that expires while a delayed payment confirmation is still in flight.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would idempotency and reconciliation handle an uncertain payment outcome without overselling?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "evolution-and-design-reviews",
+      "title": "Evolution and design reviews",
+      "topics": [
+        {
+          "stable_key": "tradeoff-driven-review",
+          "title": "Tradeoff-driven review",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "State assumptions, compare credible alternatives, and identify the simplest design meeting requirements.",
+              "kind": "concept",
+              "source_url": "https://sre.google/sre-book/simplicity/",
+              "content_url": "https://sre.google/sre-book/simplicity/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Review a proposal with five microservices for a small product and identify evidence needed to justify them.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/simplicity/",
+              "content_url": "https://sre.google/sre-book/simplicity/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Which failure modes should a design review examine beyond the normal request path?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/simplicity/",
+              "content_url": "https://sre.google/sre-book/simplicity/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you explain a rejected design alternative using measurable requirements rather than personal preference?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/simplicity/",
+              "content_url": "https://sre.google/sre-book/simplicity/"
+            }
+          ]
+        },
+        {
+          "stable_key": "rollouts-and-data-migration",
+          "title": "Rollouts and data migration",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Keep old and new versions compatible, observe rollout health, and prepare a viable rollback path.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Plan a gradual migration from one implementation to another while requests continue.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Describe an expand-and-contract schema change that supports both old and new application versions.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can rolling back application code fail to undo a destructive or incompatible data migration?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig",
+              "content_url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig"
+            }
+          ]
+        },
+        {
+          "stable_key": "load-testing-and-cost-awareness",
+          "title": "Load testing and cost awareness",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use realistic workload models, find limiting resources, and estimate unit costs before adding infrastructure.",
+              "kind": "concept",
+              "source_url": "https://sre.google/sre-book/testing-reliability/",
+              "content_url": "https://sre.google/sre-book/testing-reliability/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design a load test including realistic read-write ratios, hot keys, and sudden traffic spikes.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/testing-reliability/",
+              "content_url": "https://sre.google/sre-book/testing-reliability/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would you distinguish CPU, database, network, and external-provider bottlenecks under load?",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/testing-reliability/",
+              "content_url": "https://sre.google/sre-book/testing-reliability/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare scaling, caching, and reducing unnecessary work using measured cost per useful request.",
+              "kind": "practice",
+              "source_url": "https://sre.google/sre-book/testing-reliability/",
+              "content_url": "https://sre.google/sre-book/testing-reliability/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -30,10 +30,15 @@ export interface SheetDetail extends SheetSummary {
 // Only explicitly staged, reviewed files in content/published reach GitHub Pages.
 const publishedFiles = import.meta.glob<{ slug: string; steps: SheetStep[] }>(
   "../../../content/published/*.json",
-  { eager: true, import: "default" },
+  { import: "default" },
 );
-const publishedBySlug = new Map(
-  Object.values(publishedFiles).map((manifest) => [manifest.slug, manifest]),
+const publishedSlugs = new Set(
+  Object.keys(publishedFiles).map((filename) =>
+    filename
+      .split("/")
+      .at(-1)!
+      .replace(/\.json$/, ""),
+  ),
 );
 
 // Keep future subjects available to publish without exposing them in the catalog.
@@ -76,6 +81,14 @@ const previewSheets: SheetSummary[] = [
     sort_order: 5,
     is_published: false,
   },
+  {
+    slug: "system-design",
+    title: "System Design",
+    description:
+      "Reason about scale, data, reliability, and the tradeoffs in real systems.",
+    sort_order: 6,
+    is_published: false,
+  },
 ];
 
 async function getJson<T>(path: string): Promise<T> {
@@ -95,21 +108,21 @@ export const getSheets = () =>
   import.meta.env.VITE_STATIC_SITE === "1"
     ? Promise.resolve(
         previewSheets
-          .filter((sheet) => publishedBySlug.has(sheet.slug))
+          .filter((sheet) => publishedSlugs.has(sheet.slug))
           .map((sheet) => ({ ...sheet, is_published: true })),
       )
     : getJson<SheetSummary[]>("/sheets");
 export const getSheet = (slug: string) => {
   if (import.meta.env.VITE_STATIC_SITE === "1") {
     const sheet = previewSheets.find((item) => item.slug === slug);
-    const published = publishedBySlug.get(slug);
-    return sheet && published
-      ? Promise.resolve<SheetDetail>({
+    const load = publishedFiles[`../../../content/published/${slug}.json`];
+    return sheet && load
+      ? load().then<SheetDetail>((published) => ({
           ...sheet,
           is_published: true,
           revision_number: null,
           steps: published.steps,
-        })
+        }))
       : Promise.reject(new Error("Sheet not found"));
   }
   return getJson<SheetDetail>(`/sheets/${encodeURIComponent(slug)}`);

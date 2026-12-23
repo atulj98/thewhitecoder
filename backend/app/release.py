@@ -15,7 +15,7 @@ from app.core.config import Settings, get_settings
 from app.models import Sheet
 
 BACKEND = Path(__file__).resolve().parents[1]
-MANIFEST = BACKEND.parent / "content" / "published" / "dsa.json"
+MANIFEST_DIRECTORY = BACKEND.parent / "content" / "published"
 
 
 def validate_production_settings(settings: Settings) -> None:
@@ -64,17 +64,20 @@ def ensure_initial_publication(db: Session, manifest: SheetManifest) -> tuple[in
 def main() -> int:
     try:
         validate_production_settings(get_settings())
-        manifest = load_manifest(MANIFEST)
+        manifests = [load_manifest(path) for path in sorted(MANIFEST_DIRECTORY.glob("*.json"))]
+        if not manifests:
+            raise ValueError("No reviewed sheet manifests were found.")
         config = Config(str(BACKEND / "alembic.ini"))
         config.set_main_option("script_location", str(BACKEND / "alembic"))
         command.upgrade(config, "head")
 
         from app.db.session import SessionLocal
 
-        with SessionLocal() as db:
-            revision, created = ensure_initial_publication(db, manifest)
-        action = "Initialized" if created else "Verified existing"
-        print(f"{action} {manifest.slug} publication: revision {revision}")
+        for manifest in manifests:
+            with SessionLocal() as db:
+                revision, created = ensure_initial_publication(db, manifest)
+            action = "Initialized" if created else "Verified existing"
+            print(f"{action} {manifest.slug} publication: revision {revision}")
         return 0
     except SQLAlchemyError:
         # Connection errors may include credentials; never print bind parameters

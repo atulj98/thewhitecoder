@@ -1,0 +1,1107 @@
+{
+  "manifest_version": 1,
+  "slug": "oops",
+  "steps": [
+    {
+      "stable_key": "objects-and-invariants",
+      "title": "Objects and invariants",
+      "topics": [
+        {
+          "stable_key": "classes-objects-and-identity",
+          "title": "Classes, objects, and identity",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate an object's state, behavior, and identity; compare reference semantics with values.",
+              "kind": "concept",
+              "source_url": "https://dev.java/learn/language/oop/classes-objects/",
+              "content_url": "https://dev.java/learn/language/oop/classes-objects/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain class versus object using two bank accounts with equal balances but different identities.",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/classes-objects/",
+              "content_url": "https://dev.java/learn/language/oop/classes-objects/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Sketch a Counter class and show which state belongs to each of two instances.",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/classes-objects/",
+              "content_url": "https://dev.java/learn/language/oop/classes-objects/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "When should a Money value be compared by its fields rather than object identity?",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/classes-objects/",
+              "content_url": "https://dev.java/learn/language/oop/classes-objects/"
+            }
+          ]
+        },
+        {
+          "stable_key": "construction-and-invariants",
+          "title": "Construction and invariants",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Establish valid state during construction and make invalid combinations difficult to represent.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What invariant should every constructed Date object satisfy, including leap-year boundaries?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace C++ base-class, member, and constructor-body initialization for a derived object.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Design an Account constructor that rejects a negative opening balance without exposing a half-built object.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp"
+            }
+          ]
+        },
+        {
+          "stable_key": "encapsulation-and-access-control",
+          "title": "Encapsulation and access control",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Keep representation private and expose operations that preserve the object's rules.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/member-access-control-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/member-access-control-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why does a private balance plus an unrestricted setter still fail to protect an Account invariant?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/member-access-control-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/member-access-control-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Refactor a public vector of order lines into operations that keep the total consistent.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/member-access-control-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/member-access-control-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare public, protected, and private access for a field needed by a derived implementation.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/member-access-control-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/member-access-control-cpp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "abstraction-and-contracts",
+      "title": "Abstraction and contracts",
+      "topics": [
+        {
+          "stable_key": "interfaces-and-contracts",
+          "title": "Interfaces and contracts",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Describe observable behavior, preconditions, postconditions, and caller expectations.",
+              "kind": "concept",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Define a PaymentGateway contract that distinguishes a rejected payment from a temporary provider failure.",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Write the precondition and postcondition of Stack.pop for a nonempty stack.",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you keep a storage interface usable with both an in-memory and a disk-backed implementation?",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            }
+          ]
+        },
+        {
+          "stable_key": "abstract-classes-and-interfaces",
+          "title": "Abstract classes and interfaces",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Choose shared implementation deliberately and identify language-specific interface rules.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/abstract-classes-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/abstract-classes-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a C++ abstract base class with a Java interface, explicitly stating the language differences.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/abstract-classes-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/abstract-classes-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design a Shape interface with area and perimeter, and identify operations that need not be virtual.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/abstract-classes-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/abstract-classes-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "When does shared state in an abstract base class create coupling between otherwise independent implementations?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/abstract-classes-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/abstract-classes-cpp"
+            }
+          ]
+        },
+        {
+          "stable_key": "composition-and-delegation",
+          "title": "Composition and delegation",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Combine focused components and delegate work instead of inheriting unrelated behavior.",
+              "kind": "concept",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Model a Car with an Engine and explain why a Car should not inherit from Engine.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Replace an inheritance-based logging hierarchy with a service that receives a logger dependency.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What tests demonstrate that changing a composed cache does not change a repository's public contract?",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "inheritance-and-polymorphism",
+      "title": "Inheritance and polymorphism",
+      "topics": [
+        {
+          "stable_key": "substitutability-and-hierarchies",
+          "title": "Substitutability and hierarchies",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use inheritance for behavioral substitutability, with explicit assumptions about mutability.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/inheritance-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/inheritance-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain why a mutable Square subclass can violate a mutable Rectangle width-height contract.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/inheritance-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/inheritance-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Draw a hierarchy for read-only and mutable collections without promising unsupported operations.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/inheritance-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/inheritance-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "When would an interface plus composition be clearer than adding another level to a class hierarchy?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/inheritance-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/inheritance-cpp"
+            }
+          ]
+        },
+        {
+          "stable_key": "overloading-overriding-and-hiding",
+          "title": "Overloading, overriding, and hiding",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish compile-time overload selection, virtual overrides, and name hiding.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/function-overloading",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/function-overloading"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain overloading versus overriding with a concrete C++ pair of methods.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/function-overloading",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/function-overloading"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace which overload is selected when a derived object is passed through a base reference.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/function-overloading",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/function-overloading"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can a derived declaration hide base overloads, and what does a using declaration change?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/function-overloading",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/function-overloading"
+            }
+          ]
+        },
+        {
+          "stable_key": "virtual-dispatch-and-destruction",
+          "title": "Virtual dispatch and destruction",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use virtual dispatch intentionally and make polymorphic destruction safe.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare calling a virtual method through a base pointer with calling a nonvirtual method.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why must a C++ base destructor be virtual when derived objects are deleted through base pointers?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What design risk arises from calling virtual methods during construction or destruction?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "relationships-and-resource-ownership",
+      "title": "Relationships and resource ownership",
+      "topics": [
+        {
+          "stable_key": "association-aggregation-and-composition",
+          "title": "Association, aggregation, and composition",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Describe relationships by ownership and lifetime rather than diagram symbols alone.",
+              "kind": "concept",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a Library borrowing a Book reference with a Library owning a collection of Book objects.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Model Order and OrderLine lifetimes, including what happens when an order is removed.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would shared references between Team and Player objects complicate deletion and ownership?",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            }
+          ]
+        },
+        {
+          "stable_key": "raii-and-deterministic-cleanup",
+          "title": "RAII and deterministic cleanup",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Bind resource lifetime to scope and make cleanup work across early returns and exceptions.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/object-lifetime-and-resource-management-modern-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/object-lifetime-and-resource-management-modern-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain RAII for a file handle and distinguish it from relying on garbage collection.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/object-lifetime-and-resource-management-modern-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/object-lifetime-and-resource-management-modern-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Sketch a noncopyable scoped lock that releases its mutex when a function throws.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/object-lifetime-and-resource-management-modern-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/object-lifetime-and-resource-management-modern-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you make acquiring two resources safe if acquisition of the second one fails?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/object-lifetime-and-resource-management-modern-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/object-lifetime-and-resource-management-modern-cpp"
+            }
+          ]
+        },
+        {
+          "stable_key": "unique-and-shared-ownership",
+          "title": "Unique and shared ownership",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Choose unique ownership by default and document genuine shared lifetime requirements.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare unique_ptr, shared_ptr, and a non-owning pointer in a tree of UI widgets.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Explain why two shared_ptr objects holding each other can keep a cycle alive.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Use weak_ptr in a parent-child relationship and explain how expiration affects callers.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "values-copying-and-moving",
+      "title": "Values, copying, and moving",
+      "topics": [
+        {
+          "stable_key": "copying-and-aliasing",
+          "title": "Copying and aliasing",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish copying an owning value from copying an alias to shared mutable state.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Show a case where a shallow copy of an owning raw pointer causes a double deletion.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design copy behavior for an image object with a mutable pixel buffer.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "When is explicitly disabling copying clearer than implementing a deep copy?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp"
+            }
+          ]
+        },
+        {
+          "stable_key": "rule-of-zero-and-special-members",
+          "title": "Rule of zero and special members",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Prefer standard resource-owning members and reason about generated special member functions.",
+              "kind": "concept",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain why using vector and string members often lets a C++ class follow the rule of zero.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "apply",
+              "title": "List the special member functions you must reconsider when a class owns a raw resource.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What invariant must copy assignment preserve if allocation fails partway through the operation?",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            }
+          ]
+        },
+        {
+          "stable_key": "move-semantics-and-slicing",
+          "title": "Move semantics and slicing",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Transfer ownership safely, document moved-from state, and preserve polymorphic types.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain what std::move does and why it does not itself move any resource.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace a move of an owning buffer and describe the valid state of the source afterward.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Demonstrate object slicing when a derived value is stored in a vector of base values.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "expressive-type-design",
+      "title": "Expressive type design",
+      "topics": [
+        {
+          "stable_key": "constness-and-class-wide-state",
+          "title": "Constness and class-wide state",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Express read-only interfaces and distinguish instance state from shared class state.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/const-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/const-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What does a const member function promise, and what does it not guarantee about thread safety?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/const-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/const-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design a read-only accessor that avoids giving callers a mutable alias to private storage.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/const-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/const-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "When does a static counter introduce hidden coupling between otherwise independent test cases?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/static-members-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/static-members-cpp"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/static-members-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/static-members-cpp"
+            }
+          ]
+        },
+        {
+          "stable_key": "operator-design",
+          "title": "Operator design",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Overload operators only when their behavior matches clear value semantics.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/operator-overloading",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/operator-overloading"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Which invariants should equality and ordering satisfy for a Money value with a currency field?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/operator-overloading",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/operator-overloading"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design operator+ for a small Vector2 value without unexpectedly changing either operand.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/operator-overloading",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/operator-overloading"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why is a named method sometimes clearer than overloading an operator for a network operation?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/operator-overloading",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/operator-overloading"
+            }
+          ]
+        },
+        {
+          "stable_key": "generic-programming-and-polymorphism",
+          "title": "Generic programming and polymorphism",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare parameterized types with runtime interfaces and explain their tradeoffs.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a templated serializer with a virtual Serializer interface for plug-in implementations.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Sketch a generic bounded stack and identify type requirements imposed by its operations.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "When can compile-time polymorphism improve type checking while increasing code size or build time?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "maintainable-object-design",
+      "title": "Maintainable object design",
+      "topics": [
+        {
+          "stable_key": "cohesion-and-single-responsibility",
+          "title": "Cohesion and single responsibility",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Group behavior that changes for the same reason and keep infrastructure boundaries explicit.",
+              "kind": "concept",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "explain",
+              "title": "An Invoice class calculates tax, writes SQL, and sends email. Propose responsibility boundaries.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+              "content_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+            },
+            {
+              "stable_key": "apply",
+              "title": "What evidence would justify splitting a class rather than merely shortening its methods?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+              "content_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you keep business validation testable without constructing a real database connection?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+              "content_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+              "content_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+            }
+          ]
+        },
+        {
+          "stable_key": "extension-and-dependency-direction",
+          "title": "Extension and dependency direction",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Depend on stable abstractions and add behavior without scattering provider-specific branches.",
+              "kind": "concept",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Add a second payment provider to a checkout service without duplicating checkout rules.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+              "content_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Show constructor injection for a clock so expiry calculations can be tested deterministically.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+              "content_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+            },
+            {
+              "stable_key": "reason",
+              "title": "When does adding an interface create needless complexity instead of useful extension points?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+              "content_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+              "content_url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles"
+            }
+          ]
+        },
+        {
+          "stable_key": "small-interfaces-and-substitutable-behavior",
+          "title": "Small interfaces and substitutable behavior",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Keep contracts narrow and preserve promises when implementations are substituted.",
+              "kind": "concept",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Split a machine interface that forces a basic printer to implement scan and fax operations.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Give an example of a subclass strengthening a precondition and explain the caller impact.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would contract tests check several implementations of the same repository interface?",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "patterns-through-concrete-problems",
+      "title": "Patterns through concrete problems",
+      "topics": [
+        {
+          "stable_key": "strategy-and-policy-objects",
+          "title": "Strategy and policy objects",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Represent independently varying algorithms behind a narrow behavior contract.",
+              "kind": "concept",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design interchangeable delivery-fee policies for standard, express, and pickup orders.",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare passing a pricing function with introducing a full Strategy class hierarchy.",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How do you prevent a strategy from mutating unrelated state in the object that uses it?",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            }
+          ]
+        },
+        {
+          "stable_key": "factories-and-construction",
+          "title": "Factories and construction",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate object selection from use and keep multi-step construction valid.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design a factory that chooses a document parser without exposing parser-specific setup to callers.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp"
+            },
+            {
+              "stable_key": "apply",
+              "title": "When would a builder help construct a request with several optional fields and cross-field rules?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare returning a value, unique_ptr, and shared_ptr from a factory in terms of ownership.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp"
+            }
+          ]
+        },
+        {
+          "stable_key": "observers-and-adapters",
+          "title": "Observers and adapters",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Adapt incompatible interfaces and make notification lifetimes and failures explicit.",
+              "kind": "concept",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Wrap a legacy SMS client behind a NotificationSender interface without changing business code.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design observer subscription and unsubscription so a destroyed listener is never called.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What should happen if one observer throws while an event is being delivered to several listeners?",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "robustness-and-verification",
+      "title": "Robustness and verification",
+      "topics": [
+        {
+          "stable_key": "exception-guarantees",
+          "title": "Exception guarantees",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish no-throw, strong, and basic exception guarantees for state-changing operations.",
+              "kind": "concept",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-design-for-exception-safety",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-design-for-exception-safety"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare the basic and strong exception guarantees for adding an item to an order.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-design-for-exception-safety",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-design-for-exception-safety"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Sketch an update that prepares new state before committing it to an existing object.",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-design-for-exception-safety",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-design-for-exception-safety"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why should cleanup during stack unwinding avoid throwing another exception?",
+              "kind": "practice",
+              "source_url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-design-for-exception-safety",
+              "content_url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-design-for-exception-safety"
+            }
+          ]
+        },
+        {
+          "stable_key": "test-seams-and-doubles",
+          "title": "Test seams and doubles",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Test observable behavior and use fakes or mocks at external boundaries deliberately.",
+              "kind": "concept",
+              "source_url": "https://google.github.io/googletest/primer.html",
+              "content_url": "https://google.github.io/googletest/primer.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a fake repository with a mock repository when testing a checkout service.",
+              "kind": "practice",
+              "source_url": "https://google.github.io/googletest/primer.html",
+              "content_url": "https://google.github.io/googletest/primer.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Write test scenarios for an Account transfer: success, insufficient funds, and persistence failure.",
+              "kind": "practice",
+              "source_url": "https://google.github.io/googletest/primer.html",
+              "content_url": "https://google.github.io/googletest/primer.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can tests remain useful after internal methods are reorganized without changing behavior?",
+              "kind": "practice",
+              "source_url": "https://google.github.io/googletest/primer.html",
+              "content_url": "https://google.github.io/googletest/primer.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "objects-shared-across-threads",
+          "title": "Objects shared across threads",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Specify which state is shared and make compound operations and lock ownership explicit.",
+              "kind": "concept",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-concurrency",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-concurrency"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why can two individually thread-safe methods still form an unsafe check-then-act sequence?",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-concurrency",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-concurrency"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design a synchronized inventory reservation operation that cannot oversell one remaining item.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-concurrency",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-concurrency"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would you document whether callbacks run while an object holds its internal mutex?",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-concurrency",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-concurrency"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "low-level-design-capstones",
+      "title": "Low-level design capstones",
+      "topics": [
+        {
+          "stable_key": "library-lending-model",
+          "title": "Library lending model",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Apply contracts, ownership, and state transitions to a lending workflow.",
+              "kind": "concept",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design BookCopy, Member, and Loan objects; distinguish a title from a physical copy.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Model checkout and return so a copy cannot have two active loans at the same time.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Add reservation queues and overdue-fee policies without placing every rule in Library.",
+              "kind": "practice",
+              "source_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+              "content_url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+            }
+          ]
+        },
+        {
+          "stable_key": "parking-and-allocation-model",
+          "title": "Parking and allocation model",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Define allocation policies and legal state transitions before choosing class hierarchies.",
+              "kind": "concept",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design Vehicle, ParkingSpot, and Ticket responsibilities for a multilevel parking lot.",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Handle two entry gates attempting to allocate the same final free spot.",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Add accessible spots and configurable pricing while preserving allocation and billing contracts.",
+              "kind": "practice",
+              "source_url": "https://dev.java/learn/language/oop/interfaces/",
+              "content_url": "https://dev.java/learn/language/oop/interfaces/"
+            }
+          ]
+        },
+        {
+          "stable_key": "notification-and-order-workflows",
+          "title": "Notification and order workflows",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate business state from delivery mechanisms and make failures observable.",
+              "kind": "concept",
+              "source_url": "https://google.github.io/googletest/primer.html",
+              "content_url": "https://google.github.io/googletest/primer.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Design an order-status notifier that can deliver email and SMS through independent adapters.",
+              "kind": "practice",
+              "source_url": "https://google.github.io/googletest/primer.html",
+              "content_url": "https://google.github.io/googletest/primer.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Specify behavior when the order update succeeds but sending its notification fails.",
+              "kind": "practice",
+              "source_url": "https://google.github.io/googletest/primer.html",
+              "content_url": "https://google.github.io/googletest/primer.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Describe tests for duplicate delivery requests, provider timeouts, and an unsubscribed recipient.",
+              "kind": "practice",
+              "source_url": "https://google.github.io/googletest/primer.html",
+              "content_url": "https://google.github.io/googletest/primer.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

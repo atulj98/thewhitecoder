@@ -1,0 +1,1114 @@
+{
+  "manifest_version": 1,
+  "slug": "cn",
+  "steps": [
+    {
+      "stable_key": "network-models-and-performance",
+      "title": "Network models and performance",
+      "topics": [
+        {
+          "stable_key": "layers-and-encapsulation",
+          "title": "Layers and encapsulation",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Follow application data through transport, network, and link-layer responsibilities.",
+              "kind": "concept",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare the TCP/IP model with the OSI model without assuming every implementation has seven separate modules.",
+              "kind": "practice",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace which addresses identify a website, a transport endpoint, an IP destination, and a local link destination.",
+              "kind": "practice",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can a router forward traffic without interpreting the application's message format?",
+              "kind": "practice",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            }
+          ]
+        },
+        {
+          "stable_key": "delay-throughput-and-bottlenecks",
+          "title": "Delay, throughput, and bottlenecks",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate propagation, transmission, processing, and queuing delay from sustainable throughput.",
+              "kind": "concept",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare transmission delay with propagation delay for a large file over a long-distance link.",
+              "kind": "practice",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Ignoring overhead, compute the transmission time for a 1,500-byte packet on a 10 Mb/s link.",
+              "kind": "practice",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can a path with several fast links still have low end-to-end throughput?",
+              "kind": "practice",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            }
+          ]
+        },
+        {
+          "stable_key": "packet-switching-and-statistical-multiplexing",
+          "title": "Packet switching and statistical multiplexing",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Explain packet sharing, queue buildup, loss, and the effect of bursty demand.",
+              "kind": "concept",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare packet switching with reserving a fixed circuit for each conversation.",
+              "kind": "practice",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            },
+            {
+              "stable_key": "apply",
+              "title": "What happens to a router queue when arriving traffic exceeds its outgoing capacity for a sustained interval?",
+              "kind": "practice",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why does increasing a queue's size not automatically solve congestion or improve latency?",
+              "kind": "practice",
+              "source_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+              "content_url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "local-networks-and-link-delivery",
+      "title": "Local networks and link delivery",
+      "topics": [
+        {
+          "stable_key": "ethernet-frames-and-mac-addresses",
+          "title": "Ethernet frames and MAC addresses",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish link-layer delivery from end-to-end IP addressing and account for frame overhead.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc894.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc894.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare an Ethernet destination MAC address with an IP destination address.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc894.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc894.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace which frame addresses change when an IP packet crosses a router onto a new Ethernet link.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc894.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc894.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why must an IP packet sometimes be adapted to the maximum frame payload supported by a link?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc894.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc894.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "arp-and-neighbor-discovery",
+          "title": "ARP and neighbor discovery",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Resolve a local next-hop address without confusing it with remote host discovery.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc826.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc826.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What question does an ARP request ask, and where is that request normally delivered?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc826.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc826.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "When sending to a remote subnet, does a host resolve the remote server's MAC address or its gateway's?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc826.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc826.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why do IPv6 hosts use Neighbor Discovery rather than ARP?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4861.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4861.html"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4861.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4861.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "switching-loops-and-vlans",
+          "title": "Switching, loops, and VLANs",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Explain MAC learning, forwarding domains, and the separation of logical broadcast domains.",
+              "kind": "concept",
+              "source_url": "https://docs.kernel.org/networking/bridge.html",
+              "content_url": "https://docs.kernel.org/networking/bridge.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "How does a switch learn which port leads to a source MAC address?",
+              "kind": "practice",
+              "source_url": "https://docs.kernel.org/networking/bridge.html",
+              "content_url": "https://docs.kernel.org/networking/bridge.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "What happens when a switch does not know a frame's destination MAC address?",
+              "kind": "practice",
+              "source_url": "https://docs.kernel.org/networking/bridge.html",
+              "content_url": "https://docs.kernel.org/networking/bridge.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can a loop in an Ethernet topology cause problems, and what role do spanning-tree protocols serve?",
+              "kind": "practice",
+              "source_url": "https://docs.kernel.org/networking/bridge.html",
+              "content_url": "https://docs.kernel.org/networking/bridge.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "internet-addressing-and-diagnostics",
+      "title": "Internet addressing and diagnostics",
+      "topics": [
+        {
+          "stable_key": "ipv4-subnets-and-cidr",
+          "title": "IPv4 subnets and CIDR",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Calculate network boundaries and reason about address aggregation and routing prefixes.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4632.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain the difference between a host address and the network prefix in CIDR notation.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4632.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "For 10.0.0.0/26, identify the network, conventional broadcast address, and usable host range.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4632.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Compare aggregating adjacent routing prefixes with assigning a larger subnet to one organization.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4632.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "ipv6-addresses-and-delivery",
+          "title": "IPv6 addresses and delivery",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare address scope, autoconfiguration, header behavior, and IPv6's lack of broadcast.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8200.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare IPv4 and IPv6 address size and explain why IPv6 does not simply mean larger IPv4 packets.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8200.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Distinguish IPv6 unicast, multicast, and link-local addressing.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8200.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why must an application or diagnostic tool avoid assuming that every address is dotted-decimal IPv4?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8200.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "icmp-and-path-mtu",
+          "title": "ICMP and path MTU",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use control messages to reason about reachability and packet size without treating them as application success.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8201.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8201.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "How do TTL or Hop Limit expiration messages make traceroute-style path discovery possible?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc792.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc792.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why can a host answer ping while its web application remains unavailable?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc792.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc792.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Explain how a packet that exceeds a path's supported MTU can fail even when smaller packets succeed.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8201.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8201.html"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc792.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc792.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "routing-and-forwarding",
+      "title": "Routing and forwarding",
+      "topics": [
+        {
+          "stable_key": "forwarding-and-route-selection",
+          "title": "Forwarding and route selection",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate the forwarding data plane from the mechanisms that discover and install routes.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc1812.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc1812.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a router forwarding one packet with a routing protocol learning a network path.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc1812.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc1812.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace a packet through a router: destination lookup, TTL change, and outgoing-link delivery.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc1812.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc1812.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What observable symptoms distinguish no route to a destination from an unreachable application port?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc1812.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc1812.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "longest-prefix-matching",
+          "title": "Longest-prefix matching",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Choose the most specific applicable route and understand the role of a default route.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4632.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Why does an IP forwarding table use longest-prefix matching rather than the first matching entry?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4632.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Choose a route for 10.1.2.9 given 0.0.0.0/0, 10.0.0.0/8, and 10.1.2.0/24.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4632.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can adding a more specific route change traffic while leaving an aggregate route in place?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4632.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "interior-and-interdomain-routing",
+          "title": "Interior and interdomain routing",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare shortest-path routing within a domain with policy-based routing between domains.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4271.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4271.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Contrast the goals of OSPF within one administrative domain and BGP between autonomous systems.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc2328.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc2328.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why is the BGP-selected route not necessarily the path with the lowest end-to-end latency?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4271.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4271.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can route convergence temporarily affect connectivity after a link failure?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc4271.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc4271.html"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc2328.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc2328.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "transport-endpoints-and-reliability",
+      "title": "Transport endpoints and reliability",
+      "topics": [
+        {
+          "stable_key": "udp-and-application-responsibilities",
+          "title": "UDP and application responsibilities",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish independent datagrams from a reliable ordered byte stream.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc768.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc768.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What reliability, ordering, and message-boundary properties does UDP itself provide?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc768.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc768.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design a request-response application over UDP that detects duplicate responses and lost requests.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc768.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc768.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why should an application choosing UDP still consider congestion, rate limits, and message size?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc768.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc768.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "tcp-connection-lifecycle",
+          "title": "TCP connection lifecycle",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Trace connection establishment and closure while separating transport success from business success.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What state and sequence-number synchronization does the TCP three-way handshake establish?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare a normal TCP half-close with abruptly terminating a connection.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can a completed TCP send still fail to prove that the remote application processed a payment?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "tcp-ordering-and-flow-control",
+          "title": "TCP ordering and flow control",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Explain sequence numbers, acknowledgments, retransmission, and receiver-advertised capacity.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "How can TCP reconstruct an ordered byte stream when segments arrive out of order?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Compare receiver flow control with congestion control for the network path.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why must an application framing messages over TCP handle one message split across multiple reads?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "congestion-and-transport-performance",
+      "title": "Congestion and transport performance",
+      "topics": [
+        {
+          "stable_key": "congestion-control",
+          "title": "Congestion control",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish the congestion window from receiver capacity and reason about feedback from loss and delay.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc5681.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc5681.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Explain the roles of slow start and congestion avoidance in classic TCP congestion control.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc5681.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc5681.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why can retransmitting aggressively during overload make congestion worse?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc5681.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc5681.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What should you measure before blaming low throughput on the application server alone?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc5681.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc5681.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "round-trips-and-bandwidth-delay-product",
+          "title": "Round trips and bandwidth-delay product",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Estimate in-flight data requirements and separate link bandwidth from achievable application throughput.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Define bandwidth-delay product and explain why it matters for a long-distance high-bandwidth connection.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Estimate the bytes in flight needed to fill a 100 Mb/s path with a 100 ms round-trip time.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can reducing round trips improve a small request more than increasing peak bandwidth?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "quic-transport",
+          "title": "QUIC transport",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Compare independent streams, connection identifiers, and transport behavior over UDP.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9000.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare TCP's single ordered byte stream with QUIC's multiple transport streams.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9000.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How can connection identifiers help a QUIC connection survive an endpoint's network-address change?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9000.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What does QUIC change about cross-stream head-of-line blocking, and what blocking can still remain?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9000.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "http-and-web-delivery",
+      "title": "HTTP and web delivery",
+      "topics": [
+        {
+          "stable_key": "http-semantics-and-method-safety",
+          "title": "HTTP semantics and method safety",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish safe methods, idempotency, status codes, and representation metadata.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare safe and idempotent HTTP methods; why are those properties different?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Choose suitable responses for a missing resource, invalid request data, and a temporary unavailable dependency.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can retrying a non-idempotent request create duplicate business operations?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "http-versions-and-multiplexing",
+          "title": "HTTP versions and multiplexing",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate shared HTTP semantics from HTTP/1.1, HTTP/2, and HTTP/3 transport behavior.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9114.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9114.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare how HTTP/1.1, HTTP/2, and HTTP/3 carry concurrent requests.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9113.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9113.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why can loss on one TCP connection affect multiple HTTP/2 streams sharing that connection?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9113.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9113.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Which application assumptions should remain unchanged when migrating from HTTP/2 to HTTP/3?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9114.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9114.html"
+            },
+            {
+              "stable_key": "reference-1",
+              "title": "Additional primary reading for the applied questions",
+              "kind": "resource",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9113.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9113.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "caching-and-conditional-requests",
+          "title": "Caching and conditional requests",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Reason about freshness, validation, shared caches, and private responses.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9111.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare Cache-Control no-cache, no-store, private, and max-age.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9111.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace an ETag-based conditional request that receives a 304 response.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9111.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why must a shared cache treat personalized account responses differently from public static assets?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9111.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "naming-and-automatic-configuration",
+      "title": "Naming and automatic configuration",
+      "topics": [
+        {
+          "stable_key": "dns-resolution",
+          "title": "DNS resolution",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Trace recursive and authoritative lookups and distinguish caching from authoritative ownership.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc1034.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a recursive resolver with an authoritative DNS server.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc1034.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace a cache-miss lookup from a browser-facing resolver to an authoritative answer.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc1034.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can TTL-based caching make a DNS change appear at different times to different users?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc1034.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "dhcp-and-host-configuration",
+          "title": "DHCP and host configuration",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Identify the address, prefix, gateway, lease, and resolver information a host needs.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc2131.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc2131.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What configuration does a host typically obtain through DHCP besides its own IPv4 address?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc2131.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc2131.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace DHCP discovery, offer, request, and acknowledgment for a newly connected host.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc2131.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc2131.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How can a host have a valid local IP address but still fail to reach another subnet?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc2131.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc2131.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "cdns-and-cache-placement",
+          "title": "CDNs and cache placement",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Separate DNS-based routing, edge caching, origin delivery, and personalized cache keys.",
+              "kind": "concept",
+              "source_url": "https://developers.cloudflare.com/cache/concepts/cdn-cache-control/",
+              "content_url": "https://developers.cloudflare.com/cache/concepts/cdn-cache-control/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What latency and origin-load benefits can a CDN provide for public static files?",
+              "kind": "practice",
+              "source_url": "https://developers.cloudflare.com/cache/concepts/cdn-cache-control/",
+              "content_url": "https://developers.cloudflare.com/cache/concepts/cdn-cache-control/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Design a cache policy for versioned JavaScript assets versus a frequently updated HTML entry page.",
+              "kind": "practice",
+              "source_url": "https://developers.cloudflare.com/cache/concepts/cdn-cache-control/",
+              "content_url": "https://developers.cloudflare.com/cache/concepts/cdn-cache-control/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why can a poorly chosen cache key expose personalized content to the wrong visitor?",
+              "kind": "practice",
+              "source_url": "https://developers.cloudflare.com/cache/concepts/cdn-cache-control/",
+              "content_url": "https://developers.cloudflare.com/cache/concepts/cdn-cache-control/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "secure-communication-and-boundaries",
+      "title": "Secure communication and boundaries",
+      "topics": [
+        {
+          "stable_key": "tls-roles-and-identity",
+          "title": "TLS roles and identity",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Describe TLS authentication and protected transport at a protocol level without implementing cryptographic primitives.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8446.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What does checking the server certificate and requested hostname protect during HTTPS setup?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8446.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Distinguish encrypted transport from application authorization to view a particular user's notes.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8446.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "When TLS terminates at a load balancer, which remaining connection boundaries must the design address?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc8446.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "segmentation-and-network-policy",
+          "title": "Segmentation and network policy",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Apply least-privilege reachability rules separately from user-level authorization.",
+              "kind": "concept",
+              "source_url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+              "content_url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare allowing network connectivity to a database with authorizing a particular database operation.",
+              "kind": "practice",
+              "source_url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+              "content_url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Describe a policy where frontend workloads can reach an API but cannot connect directly to the database.",
+              "kind": "practice",
+              "source_url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+              "content_url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why should both intended allowed paths and intended denied paths be tested after a policy change?",
+              "kind": "practice",
+              "source_url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+              "content_url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/"
+            }
+          ]
+        },
+        {
+          "stable_key": "proxies-and-trusted-headers",
+          "title": "Proxies and trusted headers",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Distinguish forward proxies, reverse proxies, and the trust boundary of forwarded metadata.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare a forward proxy used by clients with a reverse proxy in front of a service.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Trace which connection a reverse proxy terminates and which destination connection it opens.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Why should an application trust forwarded client-address headers only from known proxy hops?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stable_key": "network-programming-and-diagnosis",
+      "title": "Network programming and diagnosis",
+      "topics": [
+        {
+          "stable_key": "socket-programming",
+          "title": "Socket programming",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Treat streams, datagrams, blocking operations, and partial I/O according to their actual contracts.",
+              "kind": "concept",
+              "source_url": "https://man7.org/linux/man-pages/man2/socket.2.html",
+              "content_url": "https://man7.org/linux/man-pages/man2/socket.2.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Compare bind, listen, accept, and connect in a TCP client-server lifecycle.",
+              "kind": "practice",
+              "source_url": "https://man7.org/linux/man-pages/man2/socket.2.html",
+              "content_url": "https://man7.org/linux/man-pages/man2/socket.2.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "Why must a server handle partial reads and writes rather than assume one call transfers a whole message?",
+              "kind": "practice",
+              "source_url": "https://man7.org/linux/man-pages/man2/socket.2.html",
+              "content_url": "https://man7.org/linux/man-pages/man2/socket.2.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "How would a client use timeouts and cancellation so an unavailable peer does not block work indefinitely?",
+              "kind": "practice",
+              "source_url": "https://man7.org/linux/man-pages/man2/socket.2.html",
+              "content_url": "https://man7.org/linux/man-pages/man2/socket.2.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "reading-packet-traces",
+          "title": "Reading packet traces",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Use timing and protocol evidence to narrow a failure without assuming every missing packet is loss.",
+              "kind": "concept",
+              "source_url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html",
+              "content_url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "What trace evidence distinguishes a DNS failure from a failed TCP connection attempt?",
+              "kind": "practice",
+              "source_url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html",
+              "content_url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "How would repeated retransmissions and increasing round-trip times guide your investigation?",
+              "kind": "practice",
+              "source_url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html",
+              "content_url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "What application information remains unavailable in an ordinary encrypted-traffic trace?",
+              "kind": "practice",
+              "source_url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html",
+              "content_url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html"
+            }
+          ]
+        },
+        {
+          "stable_key": "end-to-end-request-diagnosis",
+          "title": "End-to-end request diagnosis",
+          "items": [
+            {
+              "stable_key": "learn",
+              "title": "Follow naming, routing, transport, TLS, HTTP, and application processing as separate stages.",
+              "kind": "concept",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "stable_key": "explain",
+              "title": "Trace the major network stages when opening an HTTPS page from a newly connected laptop.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "stable_key": "apply",
+              "title": "The home page loads but sign-in times out. Which separate hosts and protocol stages would you check?",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "stable_key": "reason",
+              "title": "Design measurements that distinguish a slow DNS lookup, connection setup, server response, and download.",
+              "kind": "practice",
+              "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+              "content_url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

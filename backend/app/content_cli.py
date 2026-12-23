@@ -38,7 +38,7 @@ def main(argv: list[str] | None = None) -> int:
             command.add_argument("--replace", action="store_true")
     commands.add_parser("validate-all")
     publish = commands.add_parser("publish-db")
-    publish.add_argument("slug", choices=("dsa", "cn", "os", "dbms", "oops"))
+    publish.add_argument("slug", choices=("dsa", "cn", "os", "dbms", "oops", "system-design"))
     publish.add_argument("revision", type=int)
     args = parser.parse_args(argv)
 

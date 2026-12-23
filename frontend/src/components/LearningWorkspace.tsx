@@ -178,7 +178,10 @@ export default function LearningWorkspace({
       <div className="workspace-welcome">
         <div>
           <span className="section-kicker">
-            {sheet.slug.toUpperCase()} / ONE STEP AT A TIME
+            {sheet.slug === "system-design"
+              ? "SYSTEM DESIGN"
+              : sheet.slug.toUpperCase()}{" "}
+            / ONE STEP AT A TIME
           </span>
           <h1>
             {lesson && view !== "practice"
@@ -336,7 +339,9 @@ export default function LearningWorkspace({
             <p>
               {searching
                 ? "Search questions and topics across the whole sheet."
-                : "Understand the idea. Solve the problems. Make it yours."}
+                : sheet.slug === "dsa"
+                  ? "Understand the idea. Solve the problems. Make it yours."
+                  : "Explain the idea, work through the scenario, and check the reference. Make the reasoning yours."}
             </p>
           </div>
           {!searching && (
@@ -358,7 +363,10 @@ export default function LearningWorkspace({
               {!lesson &&
                 current.topic.items.filter((item) => item.kind !== "practice")
                   .length > 0 && (
-                  <details className="workspace-study-focus">
+                  <details
+                    className="workspace-study-focus"
+                    open={sheet.slug !== "dsa"}
+                  >
                     <summary>
                       <BookOpen size={15} /> Study focus & resources{" "}
                       <ChevronDown size={15} />

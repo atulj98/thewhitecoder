@@ -134,7 +134,7 @@ def test_full_dsa_import_respects_foreign_keys_and_publishes_all_questions(stric
         assert revision == 1
         assert db.scalar(select(func.count(Step.id))) == 24
         assert db.scalar(select(func.count(Topic.id))) == 102
-        assert db.scalar(select(func.count(Item.id)).where(Item.kind == "practice")) == 241
+        assert db.scalar(select(func.count(Item.id)).where(Item.kind == "practice")) == 500
         assert list_sheets(db) == []
         db.rollback()
         publish_revision(db, "dsa", revision)
@@ -146,7 +146,7 @@ def test_full_dsa_import_respects_foreign_keys_and_publishes_all_questions(stric
                 for topic in step.topics
                 for item in topic.items
             )
-            == 241
+            == 500
         )
 
 

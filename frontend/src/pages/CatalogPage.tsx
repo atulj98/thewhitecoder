@@ -10,6 +10,7 @@ import {
   Network,
   RefreshCw,
   Route,
+  Server,
   Target,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -25,6 +26,12 @@ const visuals: Record<
   os: { icon: Layers3, number: "03", tone: "peach", short: "OS" },
   dbms: { icon: Database, number: "04", tone: "lavender", short: "DBMS" },
   oops: { icon: CircuitBoard, number: "05", tone: "yellow", short: "OOPS" },
+  "system-design": {
+    icon: Server,
+    number: "06",
+    tone: "mint",
+    short: "DESIGN",
+  },
 };
 
 export default function CatalogPage() {
@@ -49,9 +56,9 @@ export default function CatalogPage() {
               <em>Master the logic.</em>
             </h1>
             <p>
-              A DSA roadmap that begins with your first programs and builds
-              toward confident problem solving. One topic at a time, at your
-              pace.
+              Build your foundations in programming, databases, operating
+              systems, and networks. Then connect the ideas through system
+              design. One topic at a time, at your pace.
             </p>
             <Link className="primary-button" to="/sheets/dsa">
               Open learning workspace <ArrowRight size={18} />
@@ -121,12 +128,13 @@ export default function CatalogPage() {
             <div>
               <span className="section-kicker">THE LEARNING PATH</span>
               <h2 id="catalog-title" tabIndex={-1}>
-                Start with DSA<span className="period">.</span>
+                Choose your next subject<span className="period">.</span>
               </h2>
             </div>
             <p>
-              Follow the order, understand the idea, then practice until it
-              clicks. Every question links directly to its platform.
+              Follow a structured path through coding challenges, explanation
+              prompts, and design scenarios. Each question includes a practice
+              link or a supporting reference.
             </p>
           </div>
           {isPending && (
