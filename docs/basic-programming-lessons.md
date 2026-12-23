@@ -27,9 +27,10 @@ access, reduced motion, and the existing light/dark themes.
   playback lifecycle, published-topic coverage, navigation, guest access,
   search, direct question links, and draft preservation across views.
 
-The catalog manifest, stable question identifiers, backend, migrations,
-authentication, and account APIs are unchanged. The 241 existing practice
-questions keep their progress and notes. Learning exercises do not create
+Attaching these lessons uses the existing stable question identifiers and account
+APIs. The expanded DSA catalog now has 500 practice entries, including every
+original question identity, so existing progress and notes remain associated
+with the same exercises. Learning exercises do not create
 account progress records or save answers. Unsaved note drafts remain in the
 workspace while switching views, with the existing warning before unloading.
 
