@@ -1,5 +1,15 @@
 -- Public lessons stay in GitHub Pages. Only authenticated, private learning
 -- state is stored here. Every callable function runs with the caller's RLS.
+-- Supabase's optional auto-RLS DDL helper runs as its administrative owner;
+-- application roles do not need permission to invoke it.
+do $$
+begin
+  if pg_catalog.to_regprocedure('public.rls_auto_enable()') is not null then
+    execute 'revoke all on function public.rls_auto_enable() from public, anon, authenticated';
+  end if;
+end;
+$$;
+
 create table public.twc_catalog_questions (
   sheet_slug text not null check (length(sheet_slug) between 1 and 64),
   step_key text not null check (length(step_key) between 1 and 80),
@@ -22,6 +32,8 @@ create table public.twc_question_states (
   foreign key (sheet_slug, step_key, topic_key, item_key)
     references public.twc_catalog_questions(sheet_slug, step_key, topic_key, item_key)
 );
+create index twc_question_states_catalog_idx on public.twc_question_states
+  (sheet_slug, step_key, topic_key, item_key);
 
 alter table public.twc_catalog_questions enable row level security;
 alter table public.twc_question_states enable row level security;

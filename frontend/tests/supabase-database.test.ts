@@ -38,6 +38,8 @@ beforeAll(async () => {
     create role authenticated nologin;
     create role anon nologin;
     create schema auth;
+    create function public.rls_auto_enable() returns void language plpgsql security definer as
+      $$ begin return; end; $$;
     create table auth.users(id uuid primary key);
     insert into auth.users values ('${alice}'), ('${bob}');
     create function auth.uid() returns uuid language sql stable as
@@ -153,6 +155,9 @@ describe("Supabase private learning state", () => {
   });
   it("denies anonymous access to both tables and every application function", async () => {
     await login("", "anon");
+    await expect(
+      db.query("select public.rls_auto_enable()"),
+    ).rejects.toMatchObject({ code: "42501" });
     await expect(
       db.query("select * from public.twc_question_states"),
     ).rejects.toMatchObject({ code: "42501" });
